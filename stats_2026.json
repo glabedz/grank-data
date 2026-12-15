@@ -1,10 +1,10 @@
 {
   "Jacoby Brissett": {
-    "games": 11,
-    "pass_ypg": 235.1,
-    "pass_tds_pg": 1.09,
-    "rush_ypg": 9.1,
-    "rush_tds_pg": 0.09,
+    "games": 12,
+    "pass_ypg": 240.8,
+    "pass_tds_pg": 1.25,
+    "rush_ypg": 7.8,
+    "rush_tds_pg": 0.08,
     "rec_pg": 0.1,
     "rec_ypg": 0.6,
     "rec_tds_pg": 0
@@ -60,14 +60,14 @@
     "rec_tds_pg": 0.22
   },
   "Marvin Harrison Jr.": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.1,
-    "rec_ypg": 28.4,
-    "rec_tds_pg": 0.33
+    "rec_pg": 2.4,
+    "rec_ypg": 29.4,
+    "rec_tds_pg": 0.3
   },
   "Jalen Brooks": {
     "games": 7,
@@ -140,14 +140,14 @@
     "rec_tds_pg": 0
   },
   "Bijan Robinson": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 93.3,
-    "rush_tds_pg": 0.58,
-    "rec_pg": 3.6,
-    "rec_ypg": 30.2,
-    "rec_tds_pg": 0.08
+    "rush_ypg": 88.5,
+    "rush_tds_pg": 0.54,
+    "rec_pg": 3.5,
+    "rec_ypg": 29.6,
+    "rec_tds_pg": 0.15
   },
   "Brian Robinson Jr.": {
     "games": 6,
@@ -160,57 +160,57 @@
     "rec_tds_pg": 0
   },
   "Drake London": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.3,
     "rush_tds_pg": 0,
-    "rec_pg": 5.3,
-    "rec_ypg": 83.1,
-    "rec_tds_pg": 0.17
+    "rec_pg": 5.5,
+    "rec_ypg": 86.4,
+    "rec_tds_pg": 0.23
   },
   "Jahan Dotson": {
-    "games": 10,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 0,
-    "rush_tds_pg": 0,
-    "rec_pg": 1.9,
-    "rec_ypg": 41.6,
-    "rec_tds_pg": 0.2
-  },
-  "Olamide Zaccheaus": {
     "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.7,
-    "rec_ypg": 3.9,
-    "rec_tds_pg": 0
+    "rec_pg": 1.8,
+    "rec_ypg": 38.5,
+    "rec_tds_pg": 0.18
   },
-  "Chris Blair": {
+  "Olamide Zaccheaus": {
     "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
+    "rec_pg": 0.7,
+    "rec_ypg": 3.6,
+    "rec_tds_pg": 0
+  },
+  "Chris Blair": {
+    "games": 13,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
     "rec_pg": 0.3,
-    "rec_ypg": 4.3,
+    "rec_ypg": 3.9,
     "rec_tds_pg": 0
   },
   "Zachariah Branch": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 1.8,
+    "rush_ypg": 1.6,
     "rush_tds_pg": 0,
-    "rec_pg": 1.3,
-    "rec_ypg": 8.7,
+    "rec_pg": 1.5,
+    "rec_ypg": 10,
     "rec_tds_pg": 0
   },
   "Nick Muse": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -220,34 +220,34 @@
     "rec_tds_pg": 0.08
   },
   "Austin Hooper": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.9,
-    "rec_ypg": 7.5,
+    "rec_pg": 0.8,
+    "rec_ypg": 6.9,
     "rec_tds_pg": 0.08
   },
   "Charlie Woerner": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 1.2,
+    "rush_ypg": 1.1,
     "rush_tds_pg": 0,
-    "rec_pg": 0.4,
-    "rec_ypg": 2.8,
+    "rec_pg": 0.5,
+    "rec_ypg": 3.7,
     "rec_tds_pg": 0.08
   },
   "Kyle Pitts Sr.": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.9,
+    "rec_pg": 3,
     "rec_ypg": 27.8,
-    "rec_tds_pg": 0.33
+    "rec_tds_pg": 0.31
   },
   "Lamar Jackson": {
     "games": 5,
@@ -260,44 +260,44 @@
     "rec_tds_pg": 0
   },
   "Derrick Henry": {
-    "games": 12,
-    "pass_ypg": -0.3,
+    "games": 13,
+    "pass_ypg": -0.2,
     "pass_tds_pg": 0,
-    "rush_ypg": 73,
+    "rush_ypg": 69.4,
     "rush_tds_pg": 0.92,
-    "rec_pg": 1.8,
-    "rec_ypg": 8.8,
+    "rec_pg": 1.7,
+    "rec_ypg": 8.1,
     "rec_tds_pg": 0.08
   },
   "Justice Hill": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 29.5,
-    "rush_tds_pg": 0.25,
+    "rush_ypg": 33.7,
+    "rush_tds_pg": 0.23,
     "rec_pg": 2.6,
-    "rec_ypg": 16.3,
+    "rec_ypg": 16.2,
     "rec_tds_pg": 0
   },
   "Rasheen Ali": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 2,
+    "rush_ypg": 1.8,
     "rush_tds_pg": 0,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Zay Flowers": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 3.5,
     "rush_tds_pg": 0,
-    "rec_pg": 5.6,
-    "rec_ypg": 81.4,
-    "rec_tds_pg": 0.36
+    "rec_pg": 5.5,
+    "rec_ypg": 83.3,
+    "rec_tds_pg": 0.42
   },
   "Chris Moore": {
     "games": 5,
@@ -320,13 +320,13 @@
     "rec_tds_pg": 0
   },
   "Ja'Kobi Lane": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.5,
-    "rec_ypg": 18.8,
+    "rec_pg": 1.7,
+    "rec_ypg": 25.6,
     "rec_tds_pg": 0
   },
   "Rashod Bateman": {
@@ -340,24 +340,24 @@
     "rec_tds_pg": 0.17
   },
   "Mark Andrews": {
+    "games": 13,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 3.5,
+    "rec_ypg": 28.6,
+    "rec_tds_pg": 0.08
+  },
+  "Matt Hibner": {
     "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 3.6,
-    "rec_ypg": 29.4,
+    "rec_pg": 1,
+    "rec_ypg": 14.3,
     "rec_tds_pg": 0.08
-  },
-  "Matt Hibner": {
-    "games": 11,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 0,
-    "rush_tds_pg": 0,
-    "rec_pg": 0.9,
-    "rec_ypg": 11.3,
-    "rec_tds_pg": 0.09
   },
   "Durham Smythe": {
     "games": 4,
@@ -370,43 +370,43 @@
     "rec_tds_pg": 0
   },
   "Josh Cuevas": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.2,
-    "rec_ypg": 14.9,
-    "rec_tds_pg": 0.08
+    "rec_pg": 1.4,
+    "rec_ypg": 15.7,
+    "rec_tds_pg": 0.23
   },
   "Josh Allen": {
-    "games": 12,
-    "pass_ypg": 235.4,
-    "pass_tds_pg": 1.33,
-    "rush_ypg": 33.6,
+    "games": 13,
+    "pass_ypg": 237,
+    "pass_tds_pg": 1.54,
+    "rush_ypg": 34.8,
     "rush_tds_pg": 0.92,
     "rec_pg": 0.1,
     "rec_ypg": 0.1,
     "rec_tds_pg": 0
   },
   "James Cook III": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 102.5,
+    "rush_ypg": 102,
     "rush_tds_pg": 1,
-    "rec_pg": 1.4,
-    "rec_ypg": 10.9,
-    "rec_tds_pg": 0
+    "rec_pg": 1.5,
+    "rec_ypg": 11.7,
+    "rec_tds_pg": 0.08
   },
   "Ray Davis": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 5.1,
+    "rush_ypg": 5.2,
     "rush_tds_pg": 0,
     "rec_pg": 0.3,
-    "rec_ypg": 3.8,
+    "rec_ypg": 3.5,
     "rec_tds_pg": 0
   },
   "Frank Gore": {
@@ -420,24 +420,24 @@
     "rec_tds_pg": 0
   },
   "DJ Moore": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 2.4,
+    "rush_ypg": 1.5,
     "rush_tds_pg": 0,
-    "rec_pg": 3.7,
-    "rec_ypg": 51.6,
-    "rec_tds_pg": 0.4
+    "rec_pg": 4,
+    "rec_ypg": 55.8,
+    "rec_tds_pg": 0.45
   },
   "Khalil Shakir": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 2.6,
+    "rush_ypg": 2,
     "rush_tds_pg": 0,
-    "rec_pg": 3.8,
-    "rec_ypg": 55.2,
-    "rec_tds_pg": 0.17
+    "rec_pg": 4.2,
+    "rec_ypg": 56.2,
+    "rec_tds_pg": 0.23
   },
   "Joshua Palmer": {
     "games": 7,
@@ -450,70 +450,70 @@
     "rec_tds_pg": 0.29
   },
   "Keon Coleman": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.4,
-    "rec_ypg": 30.2,
-    "rec_tds_pg": 0.27
+    "rec_pg": 2.3,
+    "rec_ypg": 28.9,
+    "rec_tds_pg": 0.25
   },
   "Greg Dortch": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0.6,
+    "rush_ypg": 0.5,
     "rush_tds_pg": 0,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Dalton Kincaid": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 3.5,
-    "rec_ypg": 49.2,
-    "rec_tds_pg": 0.27
+    "rec_ypg": 48.3,
+    "rec_tds_pg": 0.25
   },
   "Dawson Knox": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.4,
-    "rec_ypg": 11.4,
+    "rec_pg": 1.5,
+    "rec_ypg": 11,
     "rec_tds_pg": 0.08
   },
   "Jackson Hawes": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.2,
-    "rec_ypg": 1.3,
+    "rec_ypg": 1.2,
     "rec_tds_pg": 0
   },
   "Keleki Latu": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.2,
-    "rec_ypg": 4.6,
+    "rec_ypg": 4.2,
     "rec_tds_pg": 0.08
   },
   "Bryce Young": {
-    "games": 12,
-    "pass_ypg": 267.5,
-    "pass_tds_pg": 1.83,
-    "rush_ypg": 3.8,
+    "games": 13,
+    "pass_ypg": 270.9,
+    "pass_tds_pg": 2,
+    "rush_ypg": 3.3,
     "rush_tds_pg": 0.08,
     "rec_pg": 0,
     "rec_ypg": 0,
@@ -530,24 +530,24 @@
     "rec_tds_pg": 0
   },
   "Chuba Hubbard": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 90,
-    "rush_tds_pg": 1,
-    "rec_pg": 3.3,
-    "rec_ypg": 25.8,
-    "rec_tds_pg": 0.17
+    "rush_ypg": 96.5,
+    "rush_tds_pg": 1.15,
+    "rec_pg": 3.2,
+    "rec_ypg": 25.5,
+    "rec_tds_pg": 0.15
   },
   "Jonathon Brooks": {
-    "games": 3,
+    "games": 4,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 11.3,
+    "rush_ypg": 17.3,
     "rush_tds_pg": 0,
-    "rec_pg": 1.3,
-    "rec_ypg": 15.7,
-    "rec_tds_pg": 0
+    "rec_pg": 1.5,
+    "rec_ypg": 20.3,
+    "rec_tds_pg": 0.25
   },
   "AJ Dillon": {
     "games": 5,
@@ -560,24 +560,24 @@
     "rec_tds_pg": 0
   },
   "Jalen Coker": {
-    "games": 11,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 0,
-    "rush_tds_pg": 0,
-    "rec_pg": 3.8,
-    "rec_ypg": 55.6,
-    "rec_tds_pg": 0.36
-  },
-  "Tetairoa McMillan": {
     "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
+    "rec_pg": 4.2,
+    "rec_ypg": 58.5,
+    "rec_tds_pg": 0.33
+  },
+  "Tetairoa McMillan": {
+    "games": 13,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
     "rec_pg": 5.5,
-    "rec_ypg": 75.2,
-    "rec_tds_pg": 0.42
+    "rec_ypg": 74.8,
+    "rec_tds_pg": 0.46
   },
   "Jimmy Horn": {
     "games": 1,
@@ -590,13 +590,13 @@
     "rec_tds_pg": 0
   },
   "Brycen Tremayne": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.7,
-    "rec_ypg": 11,
+    "rec_pg": 0.6,
+    "rec_ypg": 10.2,
     "rec_tds_pg": 0
   },
   "Xavier Legette": {
@@ -620,27 +620,27 @@
     "rec_tds_pg": 0.42
   },
   "Tommy Tremble": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.6,
-    "rec_ypg": 24.2,
-    "rec_tds_pg": 0.25
+    "rec_pg": 2.8,
+    "rec_ypg": 29,
+    "rec_tds_pg": 0.38
   },
   "Mitchell Evans": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.1,
     "rush_tds_pg": 0,
     "rec_pg": 1.8,
-    "rec_ypg": 19.8,
-    "rec_tds_pg": 0.17
+    "rec_ypg": 18.9,
+    "rec_tds_pg": 0.15
   },
   "Feleipe Franks": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -650,11 +650,11 @@
     "rec_tds_pg": 0
   },
   "Caleb Williams": {
-    "games": 9,
-    "pass_ypg": 256.2,
-    "pass_tds_pg": 1.67,
-    "rush_ypg": 18.8,
-    "rush_tds_pg": 0.22,
+    "games": 10,
+    "pass_ypg": 252.8,
+    "pass_tds_pg": 1.7,
+    "rush_ypg": 18.9,
+    "rush_tds_pg": 0.2,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
@@ -670,57 +670,57 @@
     "rec_tds_pg": 0.08
   },
   "Kyle Monangai": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 58.9,
-    "rush_tds_pg": 0.71,
+    "rush_ypg": 61.8,
+    "rush_tds_pg": 0.75,
     "rec_pg": 1,
-    "rec_ypg": 9.4,
+    "rec_ypg": 9.5,
     "rec_tds_pg": 0
   },
   "Roschon Johnson": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 9.4,
-    "rush_tds_pg": 0.09,
+    "rush_ypg": 8.6,
+    "rush_tds_pg": 0.08,
     "rec_pg": 0.8,
-    "rec_ypg": 7.8,
+    "rec_ypg": 7.2,
     "rec_tds_pg": 0
   },
   "Kalif Raymond": {
-    "games": 12,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 3.1,
-    "rush_tds_pg": 0,
-    "rec_pg": 3.2,
-    "rec_ypg": 27.7,
-    "rec_tds_pg": 0.08
-  },
-  "Luther Burden III": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 2.8,
     "rush_tds_pg": 0,
-    "rec_pg": 4.9,
+    "rec_pg": 3.2,
+    "rec_ypg": 29.8,
+    "rec_tds_pg": 0.15
+  },
+  "Luther Burden III": {
+    "games": 13,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 2.5,
+    "rush_tds_pg": 0,
+    "rec_pg": 4.7,
     "rec_ypg": 61.1,
-    "rec_tds_pg": 0.33
+    "rec_tds_pg": 0.38
   },
   "Rome Odunze": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 3.9,
-    "rec_ypg": 65.8,
-    "rec_tds_pg": 0.42
+    "rec_ypg": 65.5,
+    "rec_tds_pg": 0.38
   },
   "Jahdae Walker": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -740,13 +740,13 @@
     "rec_tds_pg": 0
   },
   "Zavion Thomas": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 3.4,
+    "rush_ypg": 3.2,
     "rush_tds_pg": 0,
-    "rec_pg": 0.9,
-    "rec_ypg": 12.4,
+    "rec_pg": 0.8,
+    "rec_ypg": 11.5,
     "rec_tds_pg": 0.08
   },
   "Cole Kmet": {
@@ -770,21 +770,21 @@
     "rec_tds_pg": 0.27
   },
   "Sam Roush": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.9,
-    "rec_ypg": 8.8,
+    "rec_ypg": 10.3,
     "rec_tds_pg": 0
   },
   "Joe Burrow": {
-    "games": 12,
-    "pass_ypg": 295.2,
-    "pass_tds_pg": 2.5,
-    "rush_ypg": 9.9,
-    "rush_tds_pg": 0.33,
+    "games": 13,
+    "pass_ypg": 289.2,
+    "pass_tds_pg": 2.31,
+    "rush_ypg": 10.7,
+    "rush_tds_pg": 0.38,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
@@ -800,104 +800,104 @@
     "rec_tds_pg": 0
   },
   "Chase Brown": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 41.7,
-    "rush_tds_pg": 0.08,
-    "rec_pg": 4.8,
-    "rec_ypg": 26.3,
-    "rec_tds_pg": 0.17
+    "rush_ypg": 44.6,
+    "rush_tds_pg": 0.15,
+    "rec_pg": 4.7,
+    "rec_ypg": 26.6,
+    "rec_tds_pg": 0.15
   },
   "Samaje Perine": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 25,
-    "rush_tds_pg": 0.25,
+    "rush_ypg": 24.2,
+    "rush_tds_pg": 0.23,
     "rec_pg": 1.3,
-    "rec_ypg": 13.8,
+    "rec_ypg": 13.3,
     "rec_tds_pg": 0.08
   },
   "Tahj Brooks": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 3,
+    "rush_ypg": 2.8,
     "rush_tds_pg": 0,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Tee Higgins": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 5.5,
-    "rec_ypg": 86.7,
-    "rec_tds_pg": 0.7
+    "rec_pg": 5.3,
+    "rec_ypg": 83,
+    "rec_tds_pg": 0.64
   },
   "Dohnte Meyers": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 2.2,
+    "rush_ypg": 3.2,
     "rush_tds_pg": 0,
-    "rec_pg": 1.9,
-    "rec_ypg": 22.6,
+    "rec_pg": 1.8,
+    "rec_ypg": 20.8,
     "rec_tds_pg": 0.08
   },
   "Andrei Iosivas": {
-    "games": 4,
+    "games": 5,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2,
-    "rec_ypg": 28.8,
+    "rec_pg": 1.6,
+    "rec_ypg": 23,
     "rec_tds_pg": 0
   },
   "Ja'Marr Chase": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 6.8,
-    "rec_ypg": 91.3,
-    "rec_tds_pg": 0.58
+    "rec_ypg": 90.5,
+    "rec_tds_pg": 0.54
   },
   "Colbie Young": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.5,
-    "rec_ypg": 3.7,
-    "rec_tds_pg": 0.2
+    "rec_ypg": 3.5,
+    "rec_tds_pg": 0.18
   },
   "Mike Gesicki": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.3,
-    "rec_ypg": 30.1,
-    "rec_tds_pg": 0.5
+    "rec_pg": 2.2,
+    "rec_ypg": 30.8,
+    "rec_tds_pg": 0.46
   },
   "Drew Sample": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.2,
-    "rec_ypg": 8,
-    "rec_tds_pg": 0.17
+    "rec_pg": 1.1,
+    "rec_ypg": 7.4,
+    "rec_tds_pg": 0.15
   },
   "Tanner Hudson": {
     "games": 4,
@@ -940,73 +940,73 @@
     "rec_tds_pg": 0
   },
   "Raheim Sanders": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 8,
-    "rush_tds_pg": 0,
-    "rec_pg": 1.6,
-    "rec_ypg": 10.6,
+    "rush_ypg": 20.4,
+    "rush_tds_pg": 0.25,
+    "rec_pg": 1.4,
+    "rec_ypg": 9.3,
     "rec_tds_pg": 0
   },
   "Dylan Sampson": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 16.4,
-    "rush_tds_pg": 0.14,
-    "rec_pg": 2.9,
-    "rec_ypg": 25.4,
+    "rush_ypg": 20,
+    "rush_tds_pg": 0.13,
+    "rec_pg": 3.3,
+    "rec_ypg": 29.3,
     "rec_tds_pg": 0
   },
   "Denzel Boston": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 3.1,
-    "rec_ypg": 49.3,
-    "rec_tds_pg": 0.27
+    "rec_pg": 3,
+    "rec_ypg": 46.2,
+    "rec_tds_pg": 0.25
   },
   "KC Concepcion Jr.": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 3.7,
+    "rush_ypg": 3.4,
     "rush_tds_pg": 0.08,
-    "rec_pg": 4,
-    "rec_ypg": 50.3,
-    "rec_tds_pg": 0.17
+    "rec_pg": 4.4,
+    "rec_ypg": 52.5,
+    "rec_tds_pg": 0.15
   },
   "Jerry Jeudy": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.3,
-    "rec_ypg": 30.3,
-    "rec_tds_pg": 0.17
+    "rec_pg": 2.4,
+    "rec_ypg": 29.2,
+    "rec_tds_pg": 0.15
   },
   "Tylan Wallace": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.8,
-    "rec_ypg": 7.2,
+    "rec_ypg": 7,
     "rec_tds_pg": 0
   },
   "Malachi Corley": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.3,
-    "rec_ypg": 3.4,
+    "rec_ypg": 3.5,
     "rec_tds_pg": 0
   },
   "Isaiah Bond": {
@@ -1020,33 +1020,33 @@
     "rec_tds_pg": 0
   },
   "Harold Fannin Jr.": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": -0.3,
+    "rush_ypg": -0.2,
     "rush_tds_pg": 0,
-    "rec_pg": 4.6,
-    "rec_ypg": 54.8,
-    "rec_tds_pg": 0.33
+    "rec_pg": 4.7,
+    "rec_ypg": 54,
+    "rec_tds_pg": 0.38
   },
   "Blake Whiteheart": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.3,
-    "rec_ypg": 4,
+    "rec_ypg": 3.7,
     "rec_tds_pg": 0.08
   },
   "Carsen Ryan": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0,
-    "rec_ypg": 0,
+    "rec_pg": 0.1,
+    "rec_ypg": 1.5,
     "rec_tds_pg": 0
   },
   "Dak Prescott": {
@@ -1070,12 +1070,12 @@
     "rec_tds_pg": 0.23
   },
   "Emari Demercado": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 11.4,
+    "rush_ypg": 10,
     "rush_tds_pg": 0,
-    "rec_pg": 0.6,
+    "rec_pg": 0.5,
     "rec_ypg": 0.4,
     "rec_tds_pg": 0
   },
@@ -1160,84 +1160,84 @@
     "rec_tds_pg": 0.44
   },
   "Bo Nix": {
-    "games": 12,
-    "pass_ypg": 198.5,
-    "pass_tds_pg": 1.25,
-    "rush_ypg": 10.8,
-    "rush_tds_pg": 0.17,
+    "games": 13,
+    "pass_ypg": 207.4,
+    "pass_tds_pg": 1.23,
+    "rush_ypg": 10.5,
+    "rush_tds_pg": 0.15,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "RJ Harvey": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 14.9,
-    "rush_tds_pg": 0.14,
-    "rec_pg": 4.3,
-    "rec_ypg": 38,
-    "rec_tds_pg": 0.29
+    "rush_tds_pg": 0.13,
+    "rec_pg": 4.6,
+    "rec_ypg": 41.5,
+    "rec_tds_pg": 0.25
   },
   "J.K. Dobbins": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 32.4,
-    "rush_tds_pg": 0.3,
-    "rec_pg": 0.9,
-    "rec_ypg": 3.1,
+    "rush_ypg": 33.7,
+    "rush_tds_pg": 0.36,
+    "rec_pg": 0.8,
+    "rec_ypg": 2.8,
     "rec_tds_pg": 0
   },
   "Jonah Coleman": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 52.3,
-    "rush_tds_pg": 0.88,
-    "rec_pg": 3.3,
-    "rec_ypg": 24.4,
+    "rush_ypg": 50.8,
+    "rush_tds_pg": 0.89,
+    "rec_pg": 3,
+    "rec_ypg": 21.7,
     "rec_tds_pg": 0
   },
   "Pat Bryant": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 2,
+    "rush_ypg": 1.8,
     "rush_tds_pg": 0,
-    "rec_pg": 3.5,
-    "rec_ypg": 47.3,
-    "rec_tds_pg": 0.5
+    "rec_pg": 3.6,
+    "rec_ypg": 50.8,
+    "rec_tds_pg": 0.56
   },
   "Courtland Sutton": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 2.2,
-    "rec_ypg": 22.5,
-    "rec_tds_pg": 0.17
+    "rec_ypg": 21.9,
+    "rec_tds_pg": 0.15
   },
   "Troy Franklin": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.4,
     "rush_tds_pg": 0,
     "rec_pg": 0.9,
-    "rec_ypg": 9.6,
+    "rec_ypg": 11.7,
     "rec_tds_pg": 0
   },
   "Jaylen Waddle": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 2.9,
+    "rush_ypg": 2.7,
     "rush_tds_pg": 0,
     "rec_pg": 3.6,
-    "rec_ypg": 41.3,
-    "rec_tds_pg": 0.17
+    "rec_ypg": 42.5,
+    "rec_tds_pg": 0.15
   },
   "Marvin Mims": {
     "games": 4,
@@ -1250,43 +1250,43 @@
     "rec_tds_pg": 0
   },
   "Evan Engram": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.1,
     "rush_tds_pg": 0.08,
-    "rec_pg": 1.9,
-    "rec_ypg": 20.3,
+    "rec_pg": 1.8,
+    "rec_ypg": 20.8,
     "rec_tds_pg": 0.08
   },
   "Adam Trautman": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.8,
-    "rec_ypg": 6.1,
+    "rec_pg": 0.9,
+    "rec_ypg": 7.8,
     "rec_tds_pg": 0.08
   },
   "Nate Adkins": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.5,
     "rush_tds_pg": 0,
     "rec_pg": 0.8,
-    "rec_ypg": 4.9,
-    "rec_tds_pg": 0.25
+    "rec_ypg": 4.8,
+    "rec_tds_pg": 0.23
   },
   "Jared Goff": {
-    "games": 12,
-    "pass_ypg": 273.9,
-    "pass_tds_pg": 1.83,
-    "rush_ypg": 4.6,
-    "rush_tds_pg": 0.08,
+    "games": 13,
+    "pass_ypg": 274.8,
+    "pass_tds_pg": 1.85,
+    "rush_ypg": 4.5,
+    "rush_tds_pg": 0.15,
     "rec_pg": 0,
-    "rec_ypg": 0.3,
+    "rec_ypg": 0.2,
     "rec_tds_pg": 0
   },
   "Jahmyr Gibbs": {
@@ -1300,63 +1300,63 @@
     "rec_tds_pg": 0.17
   },
   "Sione Vaki": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 19.3,
+    "rush_ypg": 20.5,
     "rush_tds_pg": 0,
-    "rec_pg": 1,
-    "rec_ypg": 7.3,
+    "rec_pg": 1.1,
+    "rec_ypg": 7.4,
     "rec_tds_pg": 0
   },
   "Jacob Saylors": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.8,
     "rush_tds_pg": 0,
-    "rec_pg": 0,
-    "rec_ypg": 0,
+    "rec_pg": 0.1,
+    "rec_ypg": 0.3,
     "rec_tds_pg": 0
   },
   "Amon-Ra St. Brown": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0.8,
+    "rush_ypg": 0.7,
     "rush_tds_pg": 0,
-    "rec_pg": 6.9,
-    "rec_ypg": 83.3,
-    "rec_tds_pg": 0.67
+    "rec_pg": 7.2,
+    "rec_ypg": 83.9,
+    "rec_tds_pg": 0.69
   },
   "Jameson Williams": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 1.4,
-    "rush_tds_pg": 0,
-    "rec_pg": 3.6,
-    "rec_ypg": 58.9,
-    "rec_tds_pg": 0.5
+    "rush_ypg": 1.5,
+    "rush_tds_pg": 0.08,
+    "rec_pg": 3.8,
+    "rec_ypg": 64.5,
+    "rec_tds_pg": 0.54
   },
   "Isaac TeSlaa": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 1.2,
-    "rec_ypg": 21.9,
-    "rec_tds_pg": 0.17
+    "rec_ypg": 20.4,
+    "rec_tds_pg": 0.15
   },
   "Tay Martin": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.1,
-    "rec_ypg": 0.9,
+    "rec_pg": 0.2,
+    "rec_ypg": 1.6,
     "rec_tds_pg": 0
   },
   "Tom Kennedy": {
@@ -1370,23 +1370,23 @@
     "rec_tds_pg": 0
   },
   "Sam LaPorta": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.2,
     "rush_tds_pg": 0,
     "rec_pg": 3.8,
-    "rec_ypg": 45.3,
-    "rec_tds_pg": 0.33
+    "rec_ypg": 44,
+    "rec_tds_pg": 0.31
   },
   "Brock Wright": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.8,
-    "rec_ypg": 7.2,
+    "rec_ypg": 6.6,
     "rec_tds_pg": 0
   },
   "Jackson Meeks": {
@@ -1400,21 +1400,21 @@
     "rec_tds_pg": 0
   },
   "Tyler Conklin": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.5,
-    "rec_ypg": 4.9,
+    "rec_ypg": 4.5,
     "rec_tds_pg": 0
   },
   "Jordan Love": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 281.7,
-    "pass_tds_pg": 2,
-    "rush_ypg": 2.5,
-    "rush_tds_pg": 0.17,
+    "pass_tds_pg": 2.08,
+    "rush_ypg": 2.3,
+    "rush_tds_pg": 0.23,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
@@ -1430,44 +1430,44 @@
     "rec_tds_pg": 0.1
   },
   "Chris Brooks": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 11.7,
+    "rush_ypg": 11.4,
     "rush_tds_pg": 0,
-    "rec_pg": 1.3,
-    "rec_ypg": 11,
+    "rec_pg": 1.5,
+    "rec_ypg": 10.8,
     "rec_tds_pg": 0
   },
   "Kaleb Johnson": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 23.9,
-    "rush_tds_pg": 0.1,
+    "rush_ypg": 21.7,
+    "rush_tds_pg": 0.09,
     "rec_pg": 0.2,
-    "rec_ypg": 2.9,
+    "rec_ypg": 2.6,
     "rec_tds_pg": 0
   },
   "Christian Watson": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 5,
-    "rec_ypg": 90.3,
-    "rec_tds_pg": 0.75
+    "rec_pg": 5.1,
+    "rec_ypg": 87.1,
+    "rec_tds_pg": 0.77
   },
   "Matthew Golden": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.5,
     "rush_tds_pg": 0,
-    "rec_pg": 5.4,
-    "rec_ypg": 85.7,
-    "rec_tds_pg": 0.5
+    "rec_pg": 5.3,
+    "rec_ypg": 86.3,
+    "rec_tds_pg": 0.62
   },
   "Jayden Reed": {
     "games": 2,
@@ -1480,13 +1480,13 @@
     "rec_tds_pg": 0
   },
   "Bo Melton": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0.3,
+    "rush_ypg": 2.2,
     "rush_tds_pg": 0,
-    "rec_pg": 0.7,
-    "rec_ypg": 5.8,
+    "rec_pg": 0.6,
+    "rec_ypg": 5.3,
     "rec_tds_pg": 0.08
   },
   "Skyy Moore": {
@@ -1500,23 +1500,23 @@
     "rec_tds_pg": 0
   },
   "Tucker Kraft": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 1.1,
+    "rush_ypg": 1,
     "rush_tds_pg": 0,
     "rec_pg": 3.5,
-    "rec_ypg": 34.3,
-    "rec_tds_pg": 0.25
+    "rec_ypg": 35.2,
+    "rec_tds_pg": 0.23
   },
   "Jonnu Smith": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.5,
-    "rec_ypg": 8.5,
+    "rec_ypg": 7.8,
     "rec_tds_pg": 0
   },
   "Josh Whyle": {
@@ -1530,20 +1530,20 @@
     "rec_tds_pg": 0
   },
   "Mark Redman": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.3,
-    "rec_ypg": 2.8,
+    "rec_ypg": 3.5,
     "rec_tds_pg": 0
   },
   "C.J. Stroud": {
-    "games": 12,
-    "pass_ypg": 270,
-    "pass_tds_pg": 2.08,
-    "rush_ypg": 14.8,
+    "games": 13,
+    "pass_ypg": 268.8,
+    "pass_tds_pg": 2,
+    "rush_ypg": 14.5,
     "rush_tds_pg": 0.08,
     "rec_pg": 0,
     "rec_ypg": 0,
@@ -1560,13 +1560,13 @@
     "rec_tds_pg": 0.13
   },
   "Woody Marks": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 40.8,
-    "rush_tds_pg": 0.18,
-    "rec_pg": 2,
-    "rec_ypg": 14.7,
+    "rush_tds_pg": 0.17,
+    "rec_pg": 2.1,
+    "rec_ypg": 14.8,
     "rec_tds_pg": 0
   },
   "British Brooks": {
@@ -1580,14 +1580,14 @@
     "rec_tds_pg": 0
   },
   "Nico Collins": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 1.2,
+    "rush_ypg": 1.1,
     "rush_tds_pg": 0,
-    "rec_pg": 4.9,
-    "rec_ypg": 65.3,
-    "rec_tds_pg": 0.6
+    "rec_pg": 5.1,
+    "rec_ypg": 66.9,
+    "rec_tds_pg": 0.55
   },
   "Jaylin Noel": {
     "games": 7,
@@ -1600,14 +1600,14 @@
     "rec_tds_pg": 0.29
   },
   "Xavier Hutchinson": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 1.3,
+    "rush_ypg": 1.2,
     "rush_tds_pg": 0,
-    "rec_pg": 2.9,
-    "rec_ypg": 37.7,
-    "rec_tds_pg": 0.25
+    "rec_pg": 3.2,
+    "rec_ypg": 38.4,
+    "rec_tds_pg": 0.31
   },
   "Kayshon Boutte": {
     "games": 10,
@@ -1630,43 +1630,43 @@
     "rec_tds_pg": 0
   },
   "Dalton Schultz": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 3.4,
-    "rec_ypg": 34.8,
-    "rec_tds_pg": 0.17
+    "rec_ypg": 34.5,
+    "rec_tds_pg": 0.15
   },
   "Marlin Klein": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1,
-    "rec_ypg": 10.1,
-    "rec_tds_pg": 0.25
+    "rec_pg": 1.1,
+    "rec_ypg": 9.3,
+    "rec_tds_pg": 0.22
   },
   "Foster Moreau": {
+    "games": 13,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 0.9,
+    "rec_ypg": 6.2,
+    "rec_tds_pg": 0.23
+  },
+  "Cade Stover": {
     "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0,
-    "rush_tds_pg": 0,
-    "rec_pg": 1,
-    "rec_ypg": 6.7,
-    "rec_tds_pg": 0.25
-  },
-  "Cade Stover": {
-    "games": 11,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 0.5,
+    "rush_ypg": 0.4,
     "rush_tds_pg": 0,
     "rec_pg": 0.3,
-    "rec_ypg": 1.5,
+    "rec_ypg": 1.4,
     "rec_tds_pg": 0
   },
   "Daniel Jones": {
@@ -1680,14 +1680,14 @@
     "rec_tds_pg": 0
   },
   "Jonathan Taylor": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 74.4,
-    "rush_tds_pg": 0.83,
-    "rec_pg": 2.9,
-    "rec_ypg": 24.3,
-    "rec_tds_pg": 0
+    "rush_ypg": 76.9,
+    "rush_tds_pg": 0.77,
+    "rec_pg": 3,
+    "rec_ypg": 24.6,
+    "rec_tds_pg": 0.08
   },
   "Seth McGowan": {
     "games": 11,
@@ -1710,73 +1710,73 @@
     "rec_tds_pg": 0
   },
   "Josh Downs": {
-    "games": 13,
+    "games": 14,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.5,
     "rush_tds_pg": 0,
-    "rec_pg": 3.8,
-    "rec_ypg": 43.5,
-    "rec_tds_pg": 0.15
+    "rec_pg": 3.7,
+    "rec_ypg": 41.6,
+    "rec_tds_pg": 0.14
   },
   "Keenan Allen": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 4.8,
-    "rec_ypg": 46.8,
-    "rec_tds_pg": 0.17
+    "rec_pg": 4.6,
+    "rec_ypg": 45.5,
+    "rec_tds_pg": 0.15
   },
   "Laquon Treadwell": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.7,
-    "rec_ypg": 20.9,
+    "rec_pg": 1.9,
+    "rec_ypg": 23.6,
     "rec_tds_pg": 0.08
   },
   "Ashton Dulin": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0.8,
+    "rush_ypg": 2.8,
     "rush_tds_pg": 0,
     "rec_pg": 0.9,
-    "rec_ypg": 18,
-    "rec_tds_pg": 0.13
+    "rec_ypg": 17,
+    "rec_tds_pg": 0.11
   },
   "Deion Burks": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 1.8,
+    "rush_ypg": 1.6,
     "rush_tds_pg": 0,
     "rec_pg": 0.6,
-    "rec_ypg": 6.4,
+    "rec_ypg": 6.9,
     "rec_tds_pg": 0
   },
   "Tyler Warren": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0.9,
-    "rush_tds_pg": 0.1,
-    "rec_pg": 4.7,
-    "rec_ypg": 36.1,
-    "rec_tds_pg": 0.2
+    "rush_ypg": 0.8,
+    "rush_tds_pg": 0.09,
+    "rec_pg": 4.5,
+    "rec_ypg": 35.9,
+    "rec_tds_pg": 0.18
   },
   "Drew Ogletree": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.3,
-    "rec_ypg": 1.8,
+    "rec_ypg": 1.6,
     "rec_tds_pg": 0
   },
   "Mo Alie-Cox": {
@@ -1790,11 +1790,11 @@
     "rec_tds_pg": 0.11
   },
   "Trevor Lawrence": {
-    "games": 12,
-    "pass_ypg": 249.3,
-    "pass_tds_pg": 1.83,
-    "rush_ypg": 13.3,
-    "rush_tds_pg": 0.17,
+    "games": 13,
+    "pass_ypg": 243.6,
+    "pass_tds_pg": 1.77,
+    "rush_ypg": 12.5,
+    "rush_tds_pg": 0.15,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
@@ -1810,23 +1810,23 @@
     "rec_tds_pg": 0
   },
   "Bhayshul Tuten": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 64.2,
-    "rush_tds_pg": 0.5,
-    "rec_pg": 2.1,
-    "rec_ypg": 22.6,
-    "rec_tds_pg": 0.3
+    "rush_ypg": 65.5,
+    "rush_tds_pg": 0.55,
+    "rec_pg": 1.9,
+    "rec_ypg": 20.5,
+    "rec_tds_pg": 0.27
   },
   "Ameer Abdullah": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 15.2,
+    "rush_ypg": 14,
     "rush_tds_pg": 0,
     "rec_pg": 0.5,
-    "rec_ypg": 3.5,
+    "rec_ypg": 3.2,
     "rec_tds_pg": 0
   },
   "Chris Rodriguez Jr.": {
@@ -1860,34 +1860,34 @@
     "rec_tds_pg": 0.6
   },
   "Jakobi Meyers": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.2,
     "rush_tds_pg": 0,
-    "rec_pg": 4,
-    "rec_ypg": 53,
-    "rec_tds_pg": 0.17
+    "rec_pg": 4.4,
+    "rec_ypg": 55.7,
+    "rec_tds_pg": 0.23
   },
   "Brian Thomas Jr.": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.3,
-    "rec_ypg": 14.3,
-    "rec_tds_pg": 0.25
+    "rec_pg": 1.2,
+    "rec_ypg": 13.9,
+    "rec_tds_pg": 0.23
   },
   "Josh Cameron": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.8,
-    "rec_ypg": 25.6,
-    "rec_tds_pg": 0.25
+    "rec_pg": 2.1,
+    "rec_ypg": 27.4,
+    "rec_tds_pg": 0.23
   },
   "CJ Williams": {
     "games": 3,
@@ -1900,40 +1900,40 @@
     "rec_tds_pg": 0
   },
   "Brenton Strange": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 3.6,
-    "rec_ypg": 39.9,
-    "rec_tds_pg": 0.18
+    "rec_pg": 3.3,
+    "rec_ypg": 36.6,
+    "rec_tds_pg": 0.17
   },
   "Nate Boerkircher": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 1.1,
-    "rec_ypg": 14.1,
-    "rec_tds_pg": 0.17
+    "rec_ypg": 14.3,
+    "rec_tds_pg": 0.15
   },
   "Quintin Morris": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.1,
-    "rec_ypg": 0.6,
+    "rec_ypg": 0.5,
     "rec_tds_pg": 0
   },
   "Patrick Mahomes II": {
-    "games": 12,
-    "pass_ypg": 266.5,
-    "pass_tds_pg": 1.83,
-    "rush_ypg": 10.7,
+    "games": 13,
+    "pass_ypg": 264.7,
+    "pass_tds_pg": 1.85,
+    "rush_ypg": 11.5,
     "rush_tds_pg": 0.08,
     "rec_pg": 0,
     "rec_ypg": 0,
@@ -1950,24 +1950,24 @@
     "rec_tds_pg": 0
   },
   "Kenneth Walker III": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 103.6,
-    "rush_tds_pg": 0.89,
+    "rush_ypg": 99.1,
+    "rush_tds_pg": 0.8,
     "rec_pg": 3.2,
-    "rec_ypg": 23.6,
-    "rec_tds_pg": 0.44
+    "rec_ypg": 22.8,
+    "rec_tds_pg": 0.4
   },
   "Emmett Johnson": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 32.3,
-    "rush_tds_pg": 0.25,
-    "rec_pg": 2.6,
-    "rec_ypg": 33.4,
-    "rec_tds_pg": 0.25
+    "rush_ypg": 30.1,
+    "rush_tds_pg": 0.23,
+    "rec_pg": 2.4,
+    "rec_ypg": 30.8,
+    "rec_tds_pg": 0.23
   },
   "Brashard Smith": {
     "games": 5,
@@ -1990,27 +1990,27 @@
     "rec_tds_pg": 0
   },
   "Rashee Rice": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 4.2,
-    "rec_ypg": 49.8,
-    "rec_tds_pg": 0.2
+    "rec_pg": 4.1,
+    "rec_ypg": 47.5,
+    "rec_tds_pg": 0.18
   },
   "Xavier Worthy": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 3.2,
-    "rec_ypg": 30.9,
-    "rec_tds_pg": 0.17
+    "rec_pg": 2.9,
+    "rec_ypg": 28.5,
+    "rec_tds_pg": 0.15
   },
   "Nikko Remigio": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -2040,74 +2040,74 @@
     "rec_tds_pg": 0.09
   },
   "Cyrus Allen": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 1,
-    "rec_ypg": 15.3,
-    "rec_tds_pg": 0.08
+    "rec_ypg": 17.1,
+    "rec_tds_pg": 0.15
   },
   "Travis Kelce": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.1,
     "rush_tds_pg": 0.08,
-    "rec_pg": 4,
-    "rec_ypg": 55.9,
-    "rec_tds_pg": 0.33
+    "rec_pg": 4.2,
+    "rec_ypg": 59.3,
+    "rec_tds_pg": 0.38
   },
   "Jake Briningstool": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.3,
-    "rec_ypg": 3.2,
+    "rec_ypg": 2.9,
     "rec_tds_pg": 0
   },
   "Noah Gray": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 2,
-    "rec_ypg": 21.3,
+    "rec_ypg": 22.2,
     "rec_tds_pg": 0.08
   },
   "Justin Herbert": {
-    "games": 11,
-    "pass_ypg": 185.5,
-    "pass_tds_pg": 0.73,
-    "rush_ypg": 26.1,
-    "rush_tds_pg": 0.18,
+    "games": 12,
+    "pass_ypg": 192.7,
+    "pass_tds_pg": 0.92,
+    "rush_ypg": 28.7,
+    "rush_tds_pg": 0.25,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Omarion Hampton": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 59.3,
-    "rush_tds_pg": 0.42,
-    "rec_pg": 1.3,
+    "rush_ypg": 58.8,
+    "rush_tds_pg": 0.46,
+    "rec_pg": 1.2,
     "rec_ypg": 7.2,
     "rec_tds_pg": 0
   },
   "Keaton Mitchell": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 16.8,
+    "rush_ypg": 15.4,
     "rush_tds_pg": 0,
-    "rec_pg": 1.8,
-    "rec_ypg": 10.4,
-    "rec_tds_pg": 0.09
+    "rec_pg": 1.7,
+    "rec_ypg": 9.5,
+    "rec_tds_pg": 0.08
   },
   "Kimani Vidal": {
     "games": 11,
@@ -2120,14 +2120,14 @@
     "rec_tds_pg": 0.09
   },
   "Ladd McConkey": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 3.3,
-    "rec_ypg": 52.6,
-    "rec_tds_pg": 0.33
+    "rec_pg": 3.6,
+    "rec_ypg": 53.3,
+    "rec_tds_pg": 0.4
   },
   "Tre' Harris": {
     "games": 11,
@@ -2140,24 +2140,24 @@
     "rec_tds_pg": 0
   },
   "Quentin Johnston": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.8,
     "rush_tds_pg": 0,
-    "rec_pg": 1.6,
-    "rec_ypg": 28.7,
-    "rec_tds_pg": 0.09
+    "rec_pg": 1.9,
+    "rec_ypg": 37.7,
+    "rec_tds_pg": 0.17
   },
   "Derius Davis": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.1,
     "rush_tds_pg": 0,
-    "rec_pg": 0.2,
-    "rec_ypg": 1.9,
-    "rec_tds_pg": 0.09
+    "rec_pg": 0.3,
+    "rec_ypg": 2.9,
+    "rec_tds_pg": 0.08
   },
   "Brenen Thompson": {
     "games": 2,
@@ -2170,50 +2170,50 @@
     "rec_tds_pg": 0
   },
   "KeAndre Lambert-Smith": {
+    "games": 8,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 0.9,
+    "rec_ypg": 13.3,
+    "rec_tds_pg": 0
+  },
+  "David Njoku": {
     "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1,
-    "rec_ypg": 15.1,
-    "rec_tds_pg": 0
-  },
-  "David Njoku": {
-    "games": 6,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 0,
-    "rush_tds_pg": 0,
-    "rec_pg": 2.2,
-    "rec_ypg": 21,
+    "rec_pg": 2.1,
+    "rec_ypg": 21.4,
     "rec_tds_pg": 0
   },
   "Oronde Gadsden II": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.2,
     "rush_tds_pg": 0,
     "rec_pg": 1.7,
-    "rec_ypg": 14.9,
-    "rec_tds_pg": 0.08
+    "rec_ypg": 15.5,
+    "rec_tds_pg": 0.15
   },
   "Charlie Kolar": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.3,
     "rush_tds_pg": 0,
-    "rec_pg": 1.7,
-    "rec_ypg": 15.9,
+    "rec_pg": 1.6,
+    "rec_ypg": 15.2,
     "rec_tds_pg": 0
   },
   "Matthew Stafford": {
-    "games": 12,
-    "pass_ypg": 240.8,
-    "pass_tds_pg": 1.67,
-    "rush_ypg": 2.4,
+    "games": 13,
+    "pass_ypg": 240.4,
+    "pass_tds_pg": 1.54,
+    "rush_ypg": 1.9,
     "rush_tds_pg": 0,
     "rec_pg": 0,
     "rec_ypg": 0,
@@ -2230,33 +2230,33 @@
     "rec_tds_pg": 0
   },
   "Kyren Williams": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 56.3,
-    "rush_tds_pg": 0.58,
-    "rec_pg": 3.6,
-    "rec_ypg": 23.9,
+    "rush_ypg": 54.7,
+    "rush_tds_pg": 0.54,
+    "rec_pg": 3.3,
+    "rec_ypg": 22.1,
     "rec_tds_pg": 0.08
   },
   "Blake Corum": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 69.8,
-    "rush_tds_pg": 0.5,
+    "rush_ypg": 71.6,
+    "rush_tds_pg": 0.46,
     "rec_pg": 1.4,
-    "rec_ypg": 11.8,
+    "rec_ypg": 12.3,
     "rec_tds_pg": 0.08
   },
   "Ronnie Rivers": {
-    "games": 6,
+    "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 16.7,
+    "rush_ypg": 14.3,
     "rush_tds_pg": 0,
-    "rec_pg": 0.2,
-    "rec_ypg": 0.8,
+    "rec_pg": 0.1,
+    "rec_ypg": 0.7,
     "rec_tds_pg": 0
   },
   "Puka Nacua": {
@@ -2290,24 +2290,24 @@
     "rec_tds_pg": 0
   },
   "Konata Mumpfield": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.8,
-    "rec_ypg": 28.8,
+    "rec_pg": 2,
+    "rec_ypg": 30.2,
     "rec_tds_pg": 0.08
   },
   "Xavier Smith": {
-    "games": 6,
+    "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 2.3,
+    "rush_ypg": 2,
     "rush_tds_pg": 0,
-    "rec_pg": 0.5,
-    "rec_ypg": 7.3,
-    "rec_tds_pg": 0.17
+    "rec_pg": 0.7,
+    "rec_ypg": 8,
+    "rec_tds_pg": 0.14
   },
   "Davis Allen": {
     "games": 11,
@@ -2320,24 +2320,24 @@
     "rec_tds_pg": 0.27
   },
   "Tyler Higbee": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 2.8,
-    "rec_ypg": 29.3,
-    "rec_tds_pg": 0.17
+    "rec_ypg": 29.8,
+    "rec_tds_pg": 0.15
   },
   "Colby Parkinson": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.6,
-    "rec_ypg": 15.5,
-    "rec_tds_pg": 0.1
+    "rec_pg": 2.7,
+    "rec_ypg": 18,
+    "rec_tds_pg": 0.09
   },
   "Terrance Ferguson": {
     "games": 3,
@@ -2350,103 +2350,103 @@
     "rec_tds_pg": 0.33
   },
   "Kirk Cousins": {
-    "games": 13,
-    "pass_ypg": 257.7,
-    "pass_tds_pg": 1.92,
-    "rush_ypg": 1.5,
-    "rush_tds_pg": 0.15,
+    "games": 14,
+    "pass_ypg": 258.3,
+    "pass_tds_pg": 1.79,
+    "rush_ypg": 1.4,
+    "rush_tds_pg": 0.14,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Ashton Jeanty": {
-    "games": 12,
-    "pass_ypg": 0,
+    "games": 13,
+    "pass_ypg": 0.4,
     "pass_tds_pg": 0,
-    "rush_ypg": 41.8,
+    "rush_ypg": 42.7,
     "rush_tds_pg": 0.08,
     "rec_pg": 4.5,
-    "rec_ypg": 47.8,
-    "rec_tds_pg": 0.33
+    "rec_ypg": 46.3,
+    "rec_tds_pg": 0.31
   },
   "Mike Washington Jr.": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 29.9,
+    "rush_ypg": 32.1,
     "rush_tds_pg": 0.08,
     "rec_pg": 0.3,
-    "rec_ypg": 1.3,
+    "rec_ypg": 1.2,
     "rec_tds_pg": 0
   },
   "Connor Heyward": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.4,
-    "rec_ypg": 3,
+    "rec_pg": 0.5,
+    "rec_ypg": 3.3,
     "rec_tds_pg": 0
   },
   "Dylan Laube": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.8,
     "rush_tds_pg": 0.08,
-    "rec_pg": 0.3,
-    "rec_ypg": 1.3,
+    "rec_pg": 0.4,
+    "rec_ypg": 1.6,
     "rec_tds_pg": 0
   },
   "Jalen Nailor": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.5,
-    "rec_ypg": 12.5,
-    "rec_tds_pg": 0.09
+    "rec_pg": 1.4,
+    "rec_ypg": 12,
+    "rec_tds_pg": 0.08
   },
   "Tre Tucker": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": -0.5,
     "rush_tds_pg": 0,
-    "rec_pg": 3.1,
-    "rec_ypg": 51,
-    "rec_tds_pg": 0.33
+    "rec_pg": 3.2,
+    "rec_ypg": 53.8,
+    "rec_tds_pg": 0.38
   },
   "Jack Bech": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 2.1,
-    "rec_ypg": 19.8,
-    "rec_tds_pg": 0.25
+    "rec_ypg": 23.6,
+    "rec_tds_pg": 0.22
   },
   "Cody White": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.8,
-    "rec_ypg": 11.2,
-    "rec_tds_pg": 0.25
+    "rec_pg": 0.7,
+    "rec_ypg": 10.3,
+    "rec_tds_pg": 0.23
   },
   "Dareke Young": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.2,
-    "rec_ypg": 3,
+    "rec_ypg": 2.8,
     "rec_tds_pg": 0
   },
   "Malik Benson": {
@@ -2460,24 +2460,24 @@
     "rec_tds_pg": 0
   },
   "Michael Mayer": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.2,
     "rush_tds_pg": 0,
-    "rec_pg": 3.9,
-    "rec_ypg": 40.1,
-    "rec_tds_pg": 0.17
+    "rec_pg": 3.8,
+    "rec_ypg": 39.1,
+    "rec_tds_pg": 0.15
   },
   "Ian Thomas": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.6,
-    "rec_ypg": 7.7,
-    "rec_tds_pg": 0.17
+    "rec_pg": 0.7,
+    "rec_ypg": 8.1,
+    "rec_tds_pg": 0.15
   },
   "Chris Myarick": {
     "games": 2,
@@ -2520,34 +2520,34 @@
     "rec_tds_pg": 0
   },
   "DJ Herman": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.4,
-    "rec_ypg": 4.4,
+    "rec_ypg": 4.1,
     "rec_tds_pg": 0
   },
   "Jaylen Wright": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 5,
-    "rush_tds_pg": 0,
-    "rec_pg": 0.5,
-    "rec_ypg": 2.1,
+    "rush_ypg": 6.5,
+    "rush_tds_pg": 0.09,
+    "rec_pg": 0.7,
+    "rec_ypg": 5.2,
     "rec_tds_pg": 0
   },
   "Caleb Douglas": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 3.4,
-    "rec_ypg": 57.3,
-    "rec_tds_pg": 0.22
+    "rec_ypg": 55,
+    "rec_tds_pg": 0.3
   },
   "Malik Washington": {
     "games": 11,
@@ -2560,14 +2560,14 @@
     "rec_tds_pg": 0.09
   },
   "Chris Bell": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 1.8,
+    "rush_ypg": 1.3,
     "rush_tds_pg": 0,
-    "rec_pg": 1.5,
-    "rec_ypg": 19.4,
-    "rec_tds_pg": 0.09
+    "rec_pg": 1.7,
+    "rec_ypg": 20.8,
+    "rec_tds_pg": 0.08
   },
   "Ryan Miller": {
     "games": 6,
@@ -2590,13 +2590,13 @@
     "rec_tds_pg": 0.2
   },
   "Greg Dulcich": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.9,
-    "rec_ypg": 29.2,
+    "rec_pg": 3,
+    "rec_ypg": 29.5,
     "rec_tds_pg": 0.08
   },
   "Seydou Traore": {
@@ -2610,13 +2610,13 @@
     "rec_tds_pg": 0
   },
   "Will Kacmarek": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.5,
-    "rec_ypg": 4.3,
+    "rec_pg": 0.6,
+    "rec_ypg": 5.2,
     "rec_tds_pg": 0
   },
   "Carson Wentz": {
@@ -2640,37 +2640,37 @@
     "rec_tds_pg": 0
   },
   "Jordan Mason": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 49,
-    "rush_tds_pg": 0.38,
-    "rec_pg": 0.5,
-    "rec_ypg": 1.6,
+    "rush_ypg": 47.8,
+    "rush_tds_pg": 0.44,
+    "rec_pg": 0.6,
+    "rec_ypg": 1.7,
     "rec_tds_pg": 0
   },
   "Aaron Jones Sr.": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 53.9,
-    "rush_tds_pg": 0.42,
-    "rec_pg": 1.9,
-    "rec_ypg": 13.2,
+    "rush_ypg": 52.4,
+    "rush_tds_pg": 0.38,
+    "rec_pg": 2,
+    "rec_ypg": 14.7,
     "rec_tds_pg": 0.08
   },
   "DeeJay Dallas": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 1.2,
+    "rush_ypg": 1.1,
     "rush_tds_pg": 0,
     "rec_pg": 0.6,
-    "rec_ypg": 4.6,
+    "rec_ypg": 5.2,
     "rec_tds_pg": 0
   },
   "Max Bredeson": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -2680,33 +2680,33 @@
     "rec_tds_pg": 0
   },
   "Justin Jefferson": {
-    "games": 11,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": -0.9,
-    "rush_tds_pg": 0,
-    "rec_pg": 6.2,
-    "rec_ypg": 76.9,
-    "rec_tds_pg": 0.45
-  },
-  "Jordan Addison": {
-    "games": 8,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 0.3,
-    "rush_tds_pg": 0,
-    "rec_pg": 2.8,
-    "rec_ypg": 37.3,
-    "rec_tds_pg": 0.13
-  },
-  "Tai Felton": {
     "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 2.8,
+    "rush_ypg": -0.8,
     "rush_tds_pg": 0,
-    "rec_pg": 1.3,
-    "rec_ypg": 12.4,
+    "rec_pg": 6.3,
+    "rec_ypg": 77.4,
+    "rec_tds_pg": 0.42
+  },
+  "Jordan Addison": {
+    "games": 9,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0.2,
+    "rush_tds_pg": 0,
+    "rec_pg": 2.9,
+    "rec_ypg": 39.8,
+    "rec_tds_pg": 0.11
+  },
+  "Tai Felton": {
+    "games": 13,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 2.5,
+    "rush_tds_pg": 0,
+    "rec_pg": 1.2,
+    "rec_ypg": 11.5,
     "rec_tds_pg": 0
   },
   "Myles Price": {
@@ -2730,14 +2730,14 @@
     "rec_tds_pg": 0
   },
   "T.J. Hockenson": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 4.5,
-    "rec_ypg": 47.6,
-    "rec_tds_pg": 0.36
+    "rec_pg": 4.6,
+    "rec_ypg": 47.7,
+    "rec_tds_pg": 0.33
   },
   "Josh Oliver": {
     "games": 3,
@@ -2750,13 +2750,13 @@
     "rec_tds_pg": 0
   },
   "Gavin Bartholomew": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1,
-    "rec_ypg": 7.9,
+    "rec_pg": 0.9,
+    "rec_ypg": 7.3,
     "rec_tds_pg": 0.08
   },
   "Drake Maye": {
@@ -2770,54 +2770,54 @@
     "rec_tds_pg": 0
   },
   "Rhamondre Stevenson": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 50.3,
-    "rush_tds_pg": 0.42,
-    "rec_pg": 2.9,
-    "rec_ypg": 26.2,
-    "rec_tds_pg": 0.25
+    "rush_ypg": 49.1,
+    "rush_tds_pg": 0.38,
+    "rec_pg": 3,
+    "rec_ypg": 24.2,
+    "rec_tds_pg": 0.23
   },
   "Corey Kiner": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 26.1,
+    "rush_ypg": 24.9,
     "rush_tds_pg": 0.08,
     "rec_pg": 0.2,
-    "rec_ypg": 1.3,
+    "rec_ypg": 1.2,
     "rec_tds_pg": 0
   },
   "Lan Larison": {
-    "games": 6,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 2.7,
-    "rush_tds_pg": 0,
-    "rec_pg": 0.7,
-    "rec_ypg": 4,
-    "rec_tds_pg": 0.17
-  },
-  "Reggie Gilliam": {
     "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0,
+    "rush_ypg": 3.1,
     "rush_tds_pg": 0,
-    "rec_pg": 0.3,
-    "rec_ypg": 1.4,
-    "rec_tds_pg": 0
+    "rec_pg": 0.6,
+    "rec_ypg": 3.4,
+    "rec_tds_pg": 0.14
   },
-  "Mack Hollins": {
+  "Reggie Gilliam": {
     "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 3.9,
-    "rec_ypg": 45.9,
-    "rec_tds_pg": 0.25
+    "rec_pg": 0.3,
+    "rec_ypg": 1.3,
+    "rec_tds_pg": 0
+  },
+  "Mack Hollins": {
+    "games": 9,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 3.7,
+    "rec_ypg": 42.3,
+    "rec_tds_pg": 0.22
   },
   "A.J. Brown": {
     "games": 4,
@@ -2830,14 +2830,14 @@
     "rec_tds_pg": 0
   },
   "DeMario Douglas": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.2,
     "rush_tds_pg": 0,
-    "rec_pg": 3.3,
-    "rec_ypg": 44.3,
-    "rec_tds_pg": 0.33
+    "rec_pg": 3.2,
+    "rec_ypg": 44.8,
+    "rec_tds_pg": 0.31
   },
   "Kyle Williams": {
     "games": 12,
@@ -2850,37 +2850,37 @@
     "rec_tds_pg": 0.17
   },
   "Romeo Doubs": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.1,
-    "rec_ypg": 41.4,
-    "rec_tds_pg": 0.43
+    "rec_pg": 2.4,
+    "rec_ypg": 43,
+    "rec_tds_pg": 0.38
   },
   "Hunter Henry": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 3.4,
-    "rec_ypg": 37.8,
-    "rec_tds_pg": 0.25
+    "rec_ypg": 38.2,
+    "rec_tds_pg": 0.23
   },
   "Eli Raridon": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2,
-    "rec_ypg": 32.8,
-    "rec_tds_pg": 0.27
+    "rec_pg": 1.8,
+    "rec_ypg": 30.1,
+    "rec_tds_pg": 0.25
   },
   "Cameron Latu": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -2910,13 +2910,13 @@
     "rec_tds_pg": 0
   },
   "Travis Etienne Jr.": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 54.7,
-    "rush_tds_pg": 0,
+    "rush_ypg": 50.6,
+    "rush_tds_pg": 0.13,
     "rec_pg": 2.9,
-    "rec_ypg": 14.1,
+    "rec_ypg": 17,
     "rec_tds_pg": 0
   },
   "Kendre Miller": {
@@ -2940,24 +2940,24 @@
     "rec_tds_pg": 0
   },
   "Chris Olave": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 6.3,
-    "rec_ypg": 83.7,
-    "rec_tds_pg": 0.17
+    "rec_pg": 6.4,
+    "rec_ypg": 88.5,
+    "rec_tds_pg": 0.23
   },
   "Devaughn Vele": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 4.2,
-    "rec_ypg": 42.7,
-    "rec_tds_pg": 0.42
+    "rec_pg": 4.1,
+    "rec_ypg": 41.8,
+    "rec_tds_pg": 0.38
   },
   "Bryce Lance": {
     "games": 12,
@@ -2990,24 +2990,24 @@
     "rec_tds_pg": 0
   },
   "Juwan Johnson": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.8,
-    "rec_ypg": 29.1,
-    "rec_tds_pg": 0.36
+    "rec_pg": 3.1,
+    "rec_ypg": 32.5,
+    "rec_tds_pg": 0.33
   },
   "Noah Fant": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.6,
-    "rec_ypg": 13.1,
-    "rec_tds_pg": 0.36
+    "rec_pg": 1.5,
+    "rec_ypg": 12,
+    "rec_tds_pg": 0.33
   },
   "Treyton Welch": {
     "games": 6,
@@ -3030,64 +3030,64 @@
     "rec_tds_pg": 0
   },
   "Cam Skattebo": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 58.3,
-    "rush_tds_pg": 0.4,
-    "rec_pg": 1.8,
-    "rec_ypg": 14.4,
+    "rush_ypg": 57.1,
+    "rush_tds_pg": 0.36,
+    "rec_pg": 1.7,
+    "rec_ypg": 13.7,
     "rec_tds_pg": 0
   },
   "Devin Singletary": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 18.8,
-    "rush_tds_pg": 0.11,
-    "rec_pg": 1.4,
-    "rec_ypg": 8.8,
-    "rec_tds_pg": 0.22
+    "rush_ypg": 18.2,
+    "rush_tds_pg": 0.1,
+    "rec_pg": 1.3,
+    "rec_ypg": 7.9,
+    "rec_tds_pg": 0.2
   },
   "Tyrone Tracy Jr.": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 7.9,
-    "rush_tds_pg": 0.29,
-    "rec_pg": 0.7,
-    "rec_ypg": 7.7,
-    "rec_tds_pg": 0.14
+    "rush_ypg": 7.5,
+    "rush_tds_pg": 0.25,
+    "rec_pg": 0.8,
+    "rec_ypg": 7.6,
+    "rec_tds_pg": 0.13
   },
   "Malik Nabers": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 5.9,
-    "rec_ypg": 70.9,
-    "rec_tds_pg": 0.25
+    "rec_pg": 6,
+    "rec_ypg": 70.5,
+    "rec_tds_pg": 0.23
   },
   "Darnell Mooney": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 2.7,
+    "rush_ypg": 2.5,
     "rush_tds_pg": 0,
-    "rec_pg": 1.5,
-    "rec_ypg": 23.3,
+    "rec_pg": 1.4,
+    "rec_ypg": 21.5,
     "rec_tds_pg": 0
   },
   "Malachi Fields": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.5,
-    "rec_ypg": 44.9,
-    "rec_tds_pg": 0.17
+    "rec_pg": 2.3,
+    "rec_ypg": 41.5,
+    "rec_tds_pg": 0.15
   },
   "Odell Beckham": {
     "games": 3,
@@ -3110,14 +3110,14 @@
     "rec_tds_pg": 0
   },
   "Isaiah Likely": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 5.3,
-    "rec_ypg": 58.1,
-    "rec_tds_pg": 0.67
+    "rec_pg": 5.5,
+    "rec_ypg": 58.7,
+    "rec_tds_pg": 0.69
   },
   "Theo Johnson": {
     "games": 8,
@@ -3130,47 +3130,47 @@
     "rec_tds_pg": 0.13
   },
   "Chris Manhertz": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.1,
-    "rec_ypg": 1.2,
+    "rec_ypg": 1.1,
     "rec_tds_pg": 0
   },
   "Geno Smith": {
-    "games": 12,
-    "pass_ypg": 220.4,
-    "pass_tds_pg": 1.33,
-    "rush_ypg": 4.7,
+    "games": 13,
+    "pass_ypg": 216.6,
+    "pass_tds_pg": 1.31,
+    "rush_ypg": 6.3,
     "rush_tds_pg": 0,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Breece Hall": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 53.4,
-    "rush_tds_pg": 0.14,
+    "rush_ypg": 51.9,
+    "rush_tds_pg": 0.13,
     "rec_pg": 2.9,
-    "rec_ypg": 29.9,
-    "rec_tds_pg": 0.14
+    "rec_ypg": 28,
+    "rec_tds_pg": 0.13
   },
   "Braelon Allen": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 63.9,
-    "rush_tds_pg": 0.25,
+    "rush_ypg": 63.8,
+    "rush_tds_pg": 0.23,
     "rec_pg": 1.8,
     "rec_ypg": 11.4,
     "rec_tds_pg": 0
   },
   "Andrew Beck": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.3,
@@ -3180,54 +3180,54 @@
     "rec_tds_pg": 0
   },
   "Isaiah Davis": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 3.7,
+    "rush_ypg": 3.4,
     "rush_tds_pg": 0,
     "rec_pg": 0.4,
-    "rec_ypg": 5.7,
+    "rec_ypg": 5.2,
     "rec_tds_pg": 0
   },
   "Garrett Wilson": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 5.2,
-    "rec_ypg": 69.6,
-    "rec_tds_pg": 0.27
+    "rec_ypg": 67.7,
+    "rec_tds_pg": 0.25
   },
   "Adonai Mitchell": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 3,
-    "rec_ypg": 52.4,
-    "rec_tds_pg": 0.25
+    "rec_pg": 2.8,
+    "rec_ypg": 46.7,
+    "rec_tds_pg": 0.33
   },
   "Omar Cooper Jr.": {
-    "games": 6,
+    "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 3.3,
-    "rec_ypg": 51,
-    "rec_tds_pg": 0.33
+    "rec_ypg": 46.4,
+    "rec_tds_pg": 0.29
   },
   "Isaiah Williams": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 2,
+    "rush_ypg": 1.8,
     "rush_tds_pg": 0,
-    "rec_pg": 1.5,
-    "rec_ypg": 18,
-    "rec_tds_pg": 0.18
+    "rec_pg": 1.4,
+    "rec_ypg": 16.5,
+    "rec_tds_pg": 0.17
   },
   "Arian Smith": {
     "games": 2,
@@ -3240,23 +3240,23 @@
     "rec_tds_pg": 0
   },
   "Kenyon Sadiq": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0.3,
+    "rush_ypg": 0.2,
     "rush_tds_pg": 0.08,
-    "rec_pg": 2.3,
-    "rec_ypg": 23.1,
+    "rec_pg": 2.2,
+    "rec_ypg": 23.2,
     "rec_tds_pg": 0.08
   },
   "Jeremy Ruckert": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.7,
-    "rec_ypg": 4,
+    "rec_ypg": 3.8,
     "rec_tds_pg": 0.08
   },
   "Jelani Woods": {
@@ -3270,14 +3270,14 @@
     "rec_tds_pg": 0
   },
   "Mason Taylor": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.7,
-    "rec_ypg": 24.2,
-    "rec_tds_pg": 0.2
+    "rec_pg": 2.8,
+    "rec_ypg": 26.9,
+    "rec_tds_pg": 0.18
   },
   "Jalen Hurts": {
     "games": 5,
@@ -3290,33 +3290,33 @@
     "rec_tds_pg": 0
   },
   "Saquon Barkley": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 47.8,
-    "rush_tds_pg": 0.6,
+    "rush_ypg": 47.4,
+    "rush_tds_pg": 0.55,
     "rec_pg": 0.8,
-    "rec_ypg": 4.9,
+    "rec_ypg": 5.2,
     "rec_tds_pg": 0
   },
   "Will Shipley": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 17.9,
-    "rush_tds_pg": 0.13,
+    "rush_ypg": 15.9,
+    "rush_tds_pg": 0.11,
     "rec_pg": 0.6,
-    "rec_ypg": 3.9,
+    "rec_ypg": 3.4,
     "rec_tds_pg": 0
   },
   "Tank Bigsby": {
-    "games": 4,
+    "games": 5,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 22.8,
-    "rush_tds_pg": 0.25,
-    "rec_pg": 0.8,
-    "rec_ypg": 2.5,
+    "rush_ypg": 19.2,
+    "rush_tds_pg": 0.2,
+    "rec_pg": 0.6,
+    "rec_ypg": 2,
     "rec_tds_pg": 0
   },
   "Dontayvion Wicks": {
@@ -3330,44 +3330,44 @@
     "rec_tds_pg": 0.17
   },
   "DeVonta Smith": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 6.6,
-    "rec_ypg": 87.3,
-    "rec_tds_pg": 0.71
+    "rec_pg": 5.8,
+    "rec_ypg": 76.4,
+    "rec_tds_pg": 0.63
   },
   "Britain Covey": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.1,
-    "rec_ypg": 0.3,
+    "rec_pg": 0.3,
+    "rec_ypg": 1.4,
     "rec_tds_pg": 0
   },
   "Darius Cooper": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 1.7,
-    "rec_ypg": 25.3,
-    "rec_tds_pg": 0.42
+    "rec_ypg": 23.5,
+    "rec_tds_pg": 0.38
   },
   "Makai Lemon": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": -0.4,
     "rush_tds_pg": 0,
     "rec_pg": 3.8,
-    "rec_ypg": 32.3,
-    "rec_tds_pg": 0.17
+    "rec_ypg": 33.4,
+    "rec_tds_pg": 0.15
   },
   "Dallas Goedert": {
     "games": 9,
@@ -3380,13 +3380,13 @@
     "rec_tds_pg": 0.22
   },
   "Johnny Mundt": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.3,
-    "rec_ypg": 1.3,
+    "rec_pg": 0.5,
+    "rec_ypg": 2.1,
     "rec_tds_pg": 0
   },
   "E.J. Jenkins": {
@@ -3410,23 +3410,23 @@
     "rec_tds_pg": 0
   },
   "Jaylen Warren": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 71.3,
-    "rush_tds_pg": 0.17,
+    "rush_ypg": 69.1,
+    "rush_tds_pg": 0.15,
     "rec_pg": 3,
-    "rec_ypg": 28.8,
+    "rec_ypg": 28.2,
     "rec_tds_pg": 0.08
   },
   "Rico Dowdle": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 31.8,
-    "rush_tds_pg": 0.11,
-    "rec_pg": 2.3,
-    "rec_ypg": 11.7,
+    "rush_ypg": 29.4,
+    "rush_tds_pg": 0.1,
+    "rec_pg": 2.4,
+    "rec_ypg": 11.2,
     "rec_tds_pg": 0
   },
   "Eli Heidenreich": {
@@ -3440,43 +3440,43 @@
     "rec_tds_pg": 0
   },
   "Michael Pittman Jr.": {
-    "games": 5,
+    "games": 6,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 1.8,
+    "rec_ypg": 22,
+    "rec_tds_pg": 0
+  },
+  "DK Metcalf": {
+    "games": 13,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0.8,
+    "rush_tds_pg": 0,
+    "rec_pg": 3.5,
+    "rec_ypg": 47.7,
+    "rec_tds_pg": 0.23
+  },
+  "Roman Wilson": {
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 2,
-    "rec_ypg": 25,
-    "rec_tds_pg": 0
-  },
-  "DK Metcalf": {
-    "games": 12,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 0.9,
-    "rush_tds_pg": 0,
-    "rec_pg": 3.6,
-    "rec_ypg": 44.1,
-    "rec_tds_pg": 0.25
-  },
-  "Roman Wilson": {
-    "games": 9,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 0,
-    "rush_tds_pg": 0,
-    "rec_pg": 2.1,
-    "rec_ypg": 33.2,
-    "rec_tds_pg": 0.22
+    "rec_ypg": 31.9,
+    "rec_tds_pg": 0.2
   },
   "Germie Bernard": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.8,
     "rush_tds_pg": 0,
     "rec_pg": 3.3,
-    "rec_ypg": 32.4,
+    "rec_ypg": 31.9,
     "rec_tds_pg": 0.08
   },
   "Ben Skowronek": {
@@ -3500,27 +3500,27 @@
     "rec_tds_pg": 0
   },
   "Pat Freiermuth": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.5,
     "rush_tds_pg": 0.08,
-    "rec_pg": 3.1,
-    "rec_ypg": 28.2,
-    "rec_tds_pg": 0.5
+    "rec_pg": 3.2,
+    "rec_ypg": 30,
+    "rec_tds_pg": 0.46
   },
   "Darnell Washington": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2,
-    "rec_ypg": 27.9,
-    "rec_tds_pg": 0.25
+    "rec_pg": 1.9,
+    "rec_ypg": 26.2,
+    "rec_tds_pg": 0.23
   },
   "Riley Nowakowski": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -3530,13 +3530,13 @@
     "rec_tds_pg": 0
   },
   "Robert Tonyan": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.2,
-    "rec_ypg": 0.6,
+    "rec_ypg": 0.5,
     "rec_tds_pg": 0
   },
   "Drew Lock": {
@@ -3550,10 +3550,10 @@
     "rec_tds_pg": 0
   },
   "Sam Darnold": {
-    "games": 9,
-    "pass_ypg": 202.9,
-    "pass_tds_pg": 1.33,
-    "rush_ypg": 11.8,
+    "games": 10,
+    "pass_ypg": 206,
+    "pass_tds_pg": 1.7,
+    "rush_ypg": 10.6,
     "rush_tds_pg": 0,
     "rec_pg": 0,
     "rec_ypg": 0,
@@ -3580,53 +3580,53 @@
     "rec_tds_pg": 0
   },
   "Brady Russell": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.3,
-    "rec_ypg": 3.3,
+    "rec_pg": 0.2,
+    "rec_ypg": 3.1,
     "rec_tds_pg": 0
   },
   "Emanuel Wilson": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 54.4,
-    "rush_tds_pg": 0.33,
-    "rec_pg": 0.8,
-    "rec_ypg": 8.9,
-    "rec_tds_pg": 0.11
+    "rush_ypg": 56.2,
+    "rush_tds_pg": 0.3,
+    "rec_pg": 0.7,
+    "rec_ypg": 8,
+    "rec_tds_pg": 0.1
   },
   "Jaxon Smith-Njigba": {
-    "games": 12,
-    "pass_ypg": 1.2,
+    "games": 13,
+    "pass_ypg": 1.1,
     "pass_tds_pg": 0,
-    "rush_ypg": 2.4,
+    "rush_ypg": 2.2,
     "rush_tds_pg": 0,
     "rec_pg": 7.3,
-    "rec_ypg": 114.8,
-    "rec_tds_pg": 0.92
+    "rec_ypg": 119.1,
+    "rec_tds_pg": 1.08
   },
   "Cooper Kupp": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.3,
-    "rec_ypg": 26.8,
-    "rec_tds_pg": 0.33
+    "rec_pg": 2.2,
+    "rec_ypg": 24.9,
+    "rec_tds_pg": 0.38
   },
   "Rashid Shaheed": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 3.9,
-    "rush_tds_pg": 0.1,
+    "rush_ypg": 3.5,
+    "rush_tds_pg": 0.09,
     "rec_pg": 1.9,
-    "rec_ypg": 19.3,
+    "rec_ypg": 19.1,
     "rec_tds_pg": 0
   },
   "Velus Jones": {
@@ -3650,13 +3650,13 @@
     "rec_tds_pg": 0
   },
   "AJ Barner": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.8,
-    "rush_tds_pg": 0.33,
-    "rec_pg": 2.6,
-    "rec_ypg": 23.3,
+    "rush_tds_pg": 0.31,
+    "rec_pg": 2.5,
+    "rec_ypg": 22.2,
     "rec_tds_pg": 0.08
   },
   "Elijah Arroyo": {
@@ -3670,74 +3670,74 @@
     "rec_tds_pg": 0
   },
   "Eric Saubert": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.3,
-    "rec_ypg": 1.7,
+    "rec_ypg": 2.3,
     "rec_tds_pg": 0.08
   },
   "Brock Purdy": {
-    "games": 11,
-    "pass_ypg": 266.5,
-    "pass_tds_pg": 2.45,
-    "rush_ypg": 21.1,
-    "rush_tds_pg": 0.18,
+    "games": 12,
+    "pass_ypg": 262.4,
+    "pass_tds_pg": 2.42,
+    "rush_ypg": 21.7,
+    "rush_tds_pg": 0.17,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Christian McCaffrey": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 59.8,
-    "rush_tds_pg": 0.92,
-    "rec_pg": 4.3,
-    "rec_ypg": 42.8,
-    "rec_tds_pg": 0.42
+    "rush_ypg": 60.5,
+    "rush_tds_pg": 0.85,
+    "rec_pg": 4.2,
+    "rec_ypg": 42.3,
+    "rec_tds_pg": 0.38
   },
   "Kaelon Black": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 32.9,
-    "rush_tds_pg": 0.17,
+    "rush_ypg": 34.5,
+    "rush_tds_pg": 0.23,
     "rec_pg": 0.6,
-    "rec_ypg": 2.5,
+    "rec_ypg": 2.8,
     "rec_tds_pg": 0
   },
   "Deebo Samuel": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 25.6,
-    "rush_tds_pg": 0.13,
-    "rec_pg": 3.5,
-    "rec_ypg": 43,
-    "rec_tds_pg": 0.5
+    "rush_ypg": 23,
+    "rush_tds_pg": 0.11,
+    "rec_pg": 3.8,
+    "rec_ypg": 47.1,
+    "rec_tds_pg": 0.44
   },
   "Demarcus Robinson": {
-    "games": 6,
+    "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 1.3,
-    "rec_ypg": 17.7,
-    "rec_tds_pg": 0.17
+    "rec_ypg": 17.4,
+    "rec_tds_pg": 0.14
   },
   "Mike Evans": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 4.3,
-    "rec_ypg": 69.1,
-    "rec_tds_pg": 0.44
+    "rec_pg": 4,
+    "rec_ypg": 64,
+    "rec_tds_pg": 0.4
   },
   "De’Zhaun Stribling": {
     "games": 1,
@@ -3770,24 +3770,24 @@
     "rec_tds_pg": 0
   },
   "Luke Farrell": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.6,
-    "rec_ypg": 5.3,
+    "rec_pg": 0.5,
+    "rec_ypg": 4.8,
     "rec_tds_pg": 0.08
   },
   "George Kittle": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 4.3,
-    "rec_ypg": 58.7,
-    "rec_tds_pg": 0.75
+    "rec_pg": 4.2,
+    "rec_ypg": 55.7,
+    "rec_tds_pg": 0.77
   },
   "Jake Tonges": {
     "games": 1,
@@ -3800,24 +3800,24 @@
     "rec_tds_pg": 0
   },
   "Baker Mayfield": {
-    "games": 9,
-    "pass_ypg": 185,
-    "pass_tds_pg": 0.78,
-    "rush_ypg": 17.3,
-    "rush_tds_pg": 0.22,
+    "games": 10,
+    "pass_ypg": 197.1,
+    "pass_tds_pg": 1.1,
+    "rush_ypg": 15.6,
+    "rush_tds_pg": 0.2,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Bucky Irving": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 93.5,
-    "rush_tds_pg": 0.83,
-    "rec_pg": 2.5,
-    "rec_ypg": 15.3,
-    "rec_tds_pg": 0.17
+    "rush_ypg": 90,
+    "rush_tds_pg": 0.77,
+    "rec_pg": 2.6,
+    "rec_ypg": 14.9,
+    "rec_tds_pg": 0.15
   },
   "Kenny Gainwell": {
     "games": 11,
@@ -3830,24 +3830,24 @@
     "rec_tds_pg": 0.09
   },
   "Josh Williams": {
-    "games": 2,
+    "games": 3,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0,
-    "rec_ypg": 0,
+    "rec_pg": 1,
+    "rec_ypg": 15.7,
     "rec_tds_pg": 0
   },
   "Emeka Egbuka": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 1.2,
-    "rush_tds_pg": 0.1,
+    "rush_ypg": 1.1,
+    "rush_tds_pg": 0.09,
     "rec_pg": 4.5,
-    "rec_ypg": 42.6,
-    "rec_tds_pg": 0.3
+    "rec_ypg": 42.3,
+    "rec_tds_pg": 0.27
   },
   "Chris Godwin Jr.": {
     "games": 12,
@@ -3860,67 +3860,67 @@
     "rec_tds_pg": 0
   },
   "Ted Hurst III": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.8,
-    "rec_ypg": 25.6,
-    "rec_tds_pg": 0.25
+    "rec_pg": 2.1,
+    "rec_ypg": 29.4,
+    "rec_tds_pg": 0.38
   },
   "Kameron Johnson": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.1,
-    "rec_ypg": 0.3,
+    "rec_ypg": 0.2,
     "rec_tds_pg": 0
   },
   "Tez Johnson": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0.9,
+    "rush_ypg": 0.8,
     "rush_tds_pg": 0,
     "rec_pg": 1.2,
-    "rec_ypg": 24.5,
+    "rec_ypg": 23.7,
     "rec_tds_pg": 0.08
   },
   "Cade Otton": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.8,
-    "rec_ypg": 28.1,
-    "rec_tds_pg": 0
+    "rec_pg": 3.2,
+    "rec_ypg": 30.9,
+    "rec_tds_pg": 0.08
   },
   "Payne Durham": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.1,
-    "rec_ypg": 0.4,
+    "rec_pg": 0.2,
+    "rec_ypg": 0.8,
     "rec_tds_pg": 0
   },
   "Bauer Sharp": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.4,
-    "rec_ypg": 6,
+    "rec_pg": 0.5,
+    "rec_ypg": 7.7,
     "rec_tds_pg": 0
   },
   "Ko Kieft": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -3930,24 +3930,24 @@
     "rec_tds_pg": 0
   },
   "Cam Ward": {
-    "games": 12,
-    "pass_ypg": 208.3,
-    "pass_tds_pg": 1.08,
-    "rush_ypg": 17,
-    "rush_tds_pg": 0.42,
+    "games": 13,
+    "pass_ypg": 212,
+    "pass_tds_pg": 1.15,
+    "rush_ypg": 18.2,
+    "rush_tds_pg": 0.38,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Tony Pollard": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 76.5,
-    "rush_tds_pg": 0.5,
-    "rec_pg": 2.3,
-    "rec_ypg": 12.9,
-    "rec_tds_pg": 0.08
+    "rush_ypg": 75.4,
+    "rush_tds_pg": 0.54,
+    "rec_pg": 2.5,
+    "rec_ypg": 13.2,
+    "rec_tds_pg": 0.15
   },
   "Tyjae Spears": {
     "games": 7,
@@ -3960,7 +3960,7 @@
     "rec_tds_pg": 0
   },
   "Julius Chestnut": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -3980,24 +3980,24 @@
     "rec_tds_pg": 0.33
   },
   "Carnell Tate": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 5,
-    "rec_ypg": 79.9,
-    "rec_tds_pg": 0.3
+    "rec_pg": 5.1,
+    "rec_ypg": 82.8,
+    "rec_tds_pg": 0.36
   },
   "Elic Ayomanor": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0,
+    "rush_ypg": 0.1,
     "rush_tds_pg": 0,
-    "rec_pg": 2.1,
-    "rec_ypg": 30.8,
-    "rec_tds_pg": 0.25
+    "rec_pg": 2.2,
+    "rec_ypg": 31.3,
+    "rec_tds_pg": 0.23
   },
   "Chimere Dike": {
     "games": 11,
@@ -4010,37 +4010,37 @@
     "rec_tds_pg": 0.09
   },
   "Calvin Ridley": {
-    "games": 11,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 0,
-    "rush_tds_pg": 0,
-    "rec_pg": 1.1,
-    "rec_ypg": 15.3,
-    "rec_tds_pg": 0.09
-  },
-  "Gunnar Helm": {
     "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.2,
-    "rec_ypg": 18.5,
+    "rec_pg": 1,
+    "rec_ypg": 14,
+    "rec_tds_pg": 0.08
+  },
+  "Gunnar Helm": {
+    "games": 13,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 2.6,
+    "rec_ypg": 21.9,
     "rec_tds_pg": 0
   },
   "Daniel Bellinger": {
-    "games": 12,
+    "games": 13,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 1.3,
-    "rec_ypg": 8.6,
+    "rec_ypg": 8.2,
     "rec_tds_pg": 0.08
   },
   "Kylen Granson": {
-    "games": 6,
+    "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -4050,7 +4050,7 @@
     "rec_tds_pg": 0
   },
   "David Martin-Robinson": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -4060,43 +4060,43 @@
     "rec_tds_pg": 0
   },
   "Jayden Daniels": {
-    "games": 10,
-    "pass_ypg": 194.8,
+    "games": 11,
+    "pass_ypg": 184.3,
     "pass_tds_pg": 1,
-    "rush_ypg": 36.6,
-    "rush_tds_pg": 0.2,
+    "rush_ypg": 40.1,
+    "rush_tds_pg": 0.18,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Jacory Croskey-Merritt": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 44,
-    "rush_tds_pg": 0.75,
-    "rec_pg": 1.3,
-    "rec_ypg": 8.8,
+    "rush_ypg": 53.6,
+    "rush_tds_pg": 0.67,
+    "rec_pg": 1.2,
+    "rec_ypg": 8.2,
     "rec_tds_pg": 0
   },
   "Rachaad White": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 26.1,
-    "rush_tds_pg": 0.09,
+    "rush_ypg": 25.7,
+    "rush_tds_pg": 0.08,
     "rec_pg": 1.8,
-    "rec_ypg": 12.5,
-    "rec_tds_pg": 0.18
+    "rec_ypg": 11.8,
+    "rec_tds_pg": 0.17
   },
   "Kaytron Allen": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 5.5,
+    "rush_ypg": 9.6,
     "rush_tds_pg": 0,
     "rec_pg": 0.3,
-    "rec_ypg": 3.9,
+    "rec_ypg": 4.4,
     "rec_tds_pg": 0
   },
   "Antonio Williams": {
@@ -4110,14 +4110,14 @@
     "rec_tds_pg": 0.18
   },
   "Stefon Diggs": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 4.5,
     "rec_ypg": 47.9,
-    "rec_tds_pg": 0.55
+    "rec_tds_pg": 0.5
   },
   "Terry McLaurin": {
     "games": 5,
@@ -4140,53 +4140,53 @@
     "rec_tds_pg": 0
   },
   "Dyami Brown": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.3,
-    "rec_ypg": 16.1,
+    "rec_pg": 1.1,
+    "rec_ypg": 14.3,
     "rec_tds_pg": 0
   },
   "Chig Okonkwo": {
-    "games": 10,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 0,
-    "rush_tds_pg": 0,
-    "rec_pg": 3.7,
-    "rec_ypg": 36.9,
-    "rec_tds_pg": 0
-  },
-  "John Bates": {
-    "games": 12,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 0,
-    "rush_tds_pg": 0,
-    "rec_pg": 0.4,
-    "rec_ypg": 2.3,
-    "rec_tds_pg": 0
-  },
-  "Ben Sinnott": {
-    "games": 12,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 0,
-    "rush_tds_pg": 0,
-    "rec_pg": 0.6,
-    "rec_ypg": 6.4,
-    "rec_tds_pg": 0.08
-  },
-  "Colson Yankoff": {
     "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
+    "rec_pg": 3.6,
+    "rec_ypg": 34.6,
+    "rec_tds_pg": 0
+  },
+  "John Bates": {
+    "games": 13,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 0.5,
+    "rec_ypg": 2.5,
+    "rec_tds_pg": 0.08
+  },
+  "Ben Sinnott": {
+    "games": 13,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 0.5,
+    "rec_ypg": 5.9,
+    "rec_tds_pg": 0.08
+  },
+  "Colson Yankoff": {
+    "games": 12,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
     "rec_pg": 0.3,
-    "rec_ypg": 2,
+    "rec_ypg": 1.8,
     "rec_tds_pg": 0
   },
   "Jack Strand": {
@@ -4200,14 +4200,14 @@
     "rec_tds_pg": 0
   },
   "Devontez Walker": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0,
+    "rush_ypg": 0.1,
     "rush_tds_pg": 0,
-    "rec_pg": 0.5,
-    "rec_ypg": 15.1,
-    "rec_tds_pg": 0.09
+    "rec_pg": 0.6,
+    "rec_ypg": 14.9,
+    "rec_tds_pg": 0.08
   },
   "John Metchie": {
     "games": 4,
@@ -4230,14 +4230,14 @@
     "rec_tds_pg": 0
   },
   "Jack Endries": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.2,
-    "rec_ypg": 10.1,
-    "rec_tds_pg": 0.11
+    "rec_pg": 1.3,
+    "rec_ypg": 10.5,
+    "rec_tds_pg": 0.1
   },
   "Jaleel McLaughlin": {
     "games": 8,
@@ -4250,13 +4250,13 @@
     "rec_tds_pg": 0
   },
   "Tyler Badie": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 8.1,
+    "rush_ypg": 7.1,
     "rush_tds_pg": 0,
-    "rec_pg": 0.9,
-    "rec_ypg": 9.6,
+    "rec_pg": 0.8,
+    "rec_ypg": 8.4,
     "rec_tds_pg": 0
   },
   "Lil'Jordan Humphrey": {
@@ -4270,14 +4270,14 @@
     "rec_tds_pg": 0
   },
   "J. Michael Sturdivant": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.5,
-    "rec_ypg": 6.8,
-    "rec_tds_pg": 0.09
+    "rec_ypg": 6.3,
+    "rec_tds_pg": 0.08
   },
   "Lewis Bond": {
     "games": 2,
@@ -4290,14 +4290,14 @@
     "rec_tds_pg": 0
   },
   "Anthony Gould": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.7,
-    "rec_ypg": 17,
-    "rec_tds_pg": 0
+    "rec_pg": 0.9,
+    "rec_ypg": 17.7,
+    "rec_tds_pg": 0.1
   },
   "Gary Jennings": {
     "games": 1,
@@ -4310,24 +4310,24 @@
     "rec_tds_pg": 0
   },
   "Tutu Atwell": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1,
-    "rec_ypg": 15.7,
+    "rec_pg": 1.2,
+    "rec_ypg": 18.9,
     "rec_tds_pg": 0
   },
   "Max Klare": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.1,
-    "rec_ypg": 1.8,
-    "rec_tds_pg": 0.11
+    "rec_pg": 0.2,
+    "rec_ypg": 2.7,
+    "rec_tds_pg": 0.1
   },
   "Demond Claiborne": {
     "games": 5,
@@ -4350,51 +4350,51 @@
     "rec_tds_pg": 0
   },
   "TreVeyon Henderson": {
-    "games": 6,
+    "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 33.8,
-    "rush_tds_pg": 0.17,
-    "rec_pg": 0.8,
-    "rec_ypg": 7.5,
+    "rush_ypg": 29,
+    "rush_tds_pg": 0.14,
+    "rec_pg": 0.7,
+    "rec_ypg": 6.4,
     "rec_tds_pg": 0
   },
   "Efton Chism III": {
-    "games": 11,
-    "pass_ypg": 1.5,
+    "games": 12,
+    "pass_ypg": 1.3,
     "pass_tds_pg": 0,
     "rush_ypg": 0.2,
     "rush_tds_pg": 0,
-    "rec_pg": 1.8,
-    "rec_ypg": 18.2,
-    "rec_tds_pg": 0.18
+    "rec_pg": 1.7,
+    "rec_ypg": 16.7,
+    "rec_tds_pg": 0.17
   },
   "Alvin Kamara": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 14.5,
-    "rush_tds_pg": 0.27,
-    "rec_pg": 2.8,
-    "rec_ypg": 16.5,
-    "rec_tds_pg": 0.27
+    "rush_ypg": 13.3,
+    "rush_tds_pg": 0.25,
+    "rec_pg": 2.7,
+    "rec_ypg": 15.6,
+    "rec_tds_pg": 0.25
   },
   "Oscar Delp": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.5,
-    "rec_ypg": 2.4,
+    "rec_ypg": 3.2,
     "rec_tds_pg": 0
   },
   "Jameis Winston": {
-    "games": 11,
-    "pass_ypg": 93.5,
-    "pass_tds_pg": 0.73,
-    "rush_ypg": 6.5,
-    "rush_tds_pg": 0.36,
+    "games": 12,
+    "pass_ypg": 85.7,
+    "pass_tds_pg": 0.67,
+    "rush_ypg": 6.1,
+    "rush_tds_pg": 0.33,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
@@ -4420,37 +4420,37 @@
     "rec_tds_pg": 0
   },
   "Mason Rudolph": {
-    "games": 6,
-    "pass_ypg": 71.7,
-    "pass_tds_pg": 0.33,
-    "rush_ypg": 2,
+    "games": 7,
+    "pass_ypg": 94.4,
+    "pass_tds_pg": 0.29,
+    "rush_ypg": 2.6,
     "rush_tds_pg": 0,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Travis Homer": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 1.4,
+    "rush_ypg": 1.3,
     "rush_tds_pg": 0,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Tory Horton": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.9,
-    "rec_ypg": 10.5,
-    "rec_tds_pg": 0.09
+    "rec_pg": 0.8,
+    "rec_ypg": 9.6,
+    "rec_tds_pg": 0.08
   },
   "Nick Kallerup": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -4470,17 +4470,17 @@
     "rec_tds_pg": 0
   },
   "Jordan James": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 3.9,
+    "rush_ypg": 3.5,
     "rush_tds_pg": 0,
     "rec_pg": 0.1,
-    "rec_ypg": 1.1,
+    "rec_ypg": 1,
     "rec_tds_pg": 0
   },
   "Brayden Willis": {
-    "games": 11,
+    "games": 12,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -4490,33 +4490,33 @@
     "rec_tds_pg": 0
   },
   "Sean Tucker": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 8,
-    "rush_tds_pg": 0.2,
+    "rush_ypg": 9.5,
+    "rush_tds_pg": 0.18,
     "rec_pg": 0.1,
-    "rec_ypg": 0.9,
+    "rec_ypg": 0.8,
     "rec_tds_pg": 0
   },
   "Jalen McMillan": {
-    "games": 3,
+    "games": 4,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0,
-    "rec_ypg": 0,
-    "rec_tds_pg": 0
+    "rec_pg": 0.8,
+    "rec_ypg": 5.5,
+    "rec_tds_pg": 0.25
   },
   "Nicholas Singleton": {
-    "games": 6,
+    "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 3.2,
+    "rush_ypg": 2.7,
     "rush_tds_pg": 0,
-    "rec_pg": 0,
-    "rec_ypg": 0,
+    "rec_pg": 0.1,
+    "rec_ypg": 0.7,
     "rec_tds_pg": 0
   },
   "Marcus Mariota": {
@@ -4530,14 +4530,14 @@
     "rec_tds_pg": 0
   },
   "Treylon Burks": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.9,
-    "rec_ypg": 38.4,
-    "rec_tds_pg": 0.2
+    "rec_pg": 1.7,
+    "rec_ypg": 34.9,
+    "rec_tds_pg": 0.18
   },
   "Michael Penix Jr.": {
     "games": 10,
@@ -4550,13 +4550,13 @@
     "rec_tds_pg": 0
   },
   "Ty Johnson": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 1.9,
+    "rush_ypg": 1.8,
     "rush_tds_pg": 0,
-    "rec_pg": 2.8,
-    "rec_ypg": 29.2,
+    "rec_pg": 2.6,
+    "rec_ypg": 26.5,
     "rec_tds_pg": 0
   },
   "Anthony Tyus": {
@@ -4600,10 +4600,10 @@
     "rec_tds_pg": 0
   },
   "Shedeur Sanders": {
-    "games": 5,
-    "pass_ypg": 101.6,
-    "pass_tds_pg": 0.8,
-    "rush_ypg": 20.6,
+    "games": 6,
+    "pass_ypg": 123.8,
+    "pass_tds_pg": 0.83,
+    "rush_ypg": 21,
     "rush_tds_pg": 0,
     "rec_pg": 0,
     "rec_ypg": 0,
@@ -4640,8 +4640,8 @@
     "rec_tds_pg": 0
   },
   "Quinn Ewers": {
-    "games": 2,
-    "pass_ypg": 4,
+    "games": 3,
+    "pass_ypg": 2.7,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
@@ -4650,13 +4650,13 @@
     "rec_tds_pg": 0
   },
   "Tanner Koziol": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.6,
-    "rec_ypg": 4.9,
+    "rec_pg": 0.5,
+    "rec_ypg": 4.5,
     "rec_tds_pg": 0
   },
   "Marquez Valdes-Scantling": {
@@ -4700,27 +4700,27 @@
     "rec_tds_pg": 0
   },
   "Brock Bowers": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0.3,
+    "rush_ypg": 0.2,
     "rush_tds_pg": 0,
-    "rec_pg": 6.3,
-    "rec_ypg": 84.5,
-    "rec_tds_pg": 0.75
+    "rec_pg": 5.9,
+    "rec_ypg": 81.2,
+    "rec_tds_pg": 0.67
   },
   "Jalen Tolbert": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.8,
-    "rec_ypg": 13.5,
-    "rec_tds_pg": 0.13
+    "rec_pg": 1,
+    "rec_ypg": 19.3,
+    "rec_tds_pg": 0.11
   },
   "Justin Joly": {
-    "games": 1,
+    "games": 2,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -4730,17 +4730,17 @@
     "rec_tds_pg": 0
   },
   "Tommy DeVito": {
-    "games": 5,
-    "pass_ypg": 117,
-    "pass_tds_pg": 1,
-    "rush_ypg": 12.8,
+    "games": 6,
+    "pass_ypg": 124.7,
+    "pass_tds_pg": 0.83,
+    "rush_ypg": 11.2,
     "rush_tds_pg": 0,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Jalen Cropper": {
-    "games": 1,
+    "games": 2,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -4770,7 +4770,7 @@
     "rec_tds_pg": 0
   },
   "Malik McClain": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -4780,54 +4780,54 @@
     "rec_tds_pg": 0
   },
   "Andy Dalton": {
-    "games": 2,
-    "pass_ypg": 126.5,
-    "pass_tds_pg": 0.5,
-    "rush_ypg": 1.5,
+    "games": 3,
+    "pass_ypg": 167.7,
+    "pass_tds_pg": 1,
+    "rush_ypg": 1,
     "rush_tds_pg": 0,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Elijah Moore": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0,
+    "rush_ypg": 1.5,
     "rush_tds_pg": 0,
-    "rec_pg": 0.7,
-    "rec_ypg": 7.4,
+    "rec_pg": 0.6,
+    "rec_ypg": 6.7,
     "rec_tds_pg": 0
   },
   "Zach Ertz": {
-    "games": 6,
+    "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.5,
-    "rec_ypg": 3.7,
+    "rec_pg": 1.1,
+    "rec_ypg": 7.4,
     "rec_tds_pg": 0
   },
   "Lew Nichols": {
-    "games": 10,
+    "games": 11,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 5.2,
+    "rush_ypg": 4.7,
     "rush_tds_pg": 0,
     "rec_pg": 0.1,
     "rec_ypg": 0.2,
     "rec_tds_pg": 0
   },
   "Jordan Watkins": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 1,
+    "rush_ypg": 0.9,
     "rush_tds_pg": 0,
-    "rec_pg": 1.8,
-    "rec_ypg": 35.8,
-    "rec_tds_pg": 0.11
+    "rec_pg": 1.6,
+    "rec_ypg": 32.2,
+    "rec_tds_pg": 0.1
   },
   "Jalon Daniels": {
     "games": 6,
@@ -4870,13 +4870,13 @@
     "rec_tds_pg": 0
   },
   "Elijah Sarratt": {
-    "games": 1,
+    "games": 2,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1,
-    "rec_ypg": 13,
+    "rec_pg": 0.5,
+    "rec_ypg": 6.5,
     "rec_tds_pg": 0
   },
   "Ja'seem Reed": {
@@ -4930,21 +4930,21 @@
     "rec_tds_pg": 0
   },
   "Jeshaun Jones": {
-    "games": 6,
+    "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.3,
-    "rec_ypg": 6.7,
+    "rec_ypg": 5.7,
     "rec_tds_pg": 0
   },
   "Spencer Rattler": {
-    "games": 4,
-    "pass_ypg": 28.5,
-    "pass_tds_pg": 0.5,
-    "rush_ypg": 6.3,
-    "rush_tds_pg": 0,
+    "games": 5,
+    "pass_ypg": 88.2,
+    "pass_tds_pg": 0.8,
+    "rush_ypg": 8.6,
+    "rush_tds_pg": 0.4,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
@@ -4960,7 +4960,7 @@
     "rec_tds_pg": 0
   },
   "Kene Nwangwu": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -5010,13 +5010,13 @@
     "rec_tds_pg": 0
   },
   "Austin Ekeler": {
-    "games": 9,
+    "games": 10,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 20.6,
-    "rush_tds_pg": 0,
-    "rec_pg": 1.8,
-    "rec_ypg": 12.6,
+    "rush_ypg": 21.1,
+    "rush_tds_pg": 0.1,
+    "rec_pg": 1.7,
+    "rec_ypg": 11.5,
     "rec_tds_pg": 0
   },
   "Craig Reynolds": {
@@ -5050,7 +5050,7 @@
     "rec_tds_pg": 0.22
   },
   "Nick Vannett": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -5130,23 +5130,23 @@
     "rec_tds_pg": 0
   },
   "Fernando Mendoza": {
-    "games": 4,
-    "pass_ypg": 158,
-    "pass_tds_pg": 1,
-    "rush_ypg": 14.3,
-    "rush_tds_pg": 0.25,
+    "games": 5,
+    "pass_ypg": 168.6,
+    "pass_tds_pg": 0.8,
+    "rush_ypg": 15.2,
+    "rush_tds_pg": 0.2,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Deven Thompkins": {
-    "games": 1,
+    "games": 2,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1,
-    "rec_ypg": 8,
+    "rec_pg": 1.5,
+    "rec_ypg": 15.5,
     "rec_tds_pg": 0
   },
   "Carlos Washington": {
@@ -5160,17 +5160,17 @@
     "rec_tds_pg": 0
   },
   "Ben Yurosek": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.5,
-    "rec_ypg": 6.6,
+    "rec_pg": 0.8,
+    "rec_ypg": 9,
     "rec_tds_pg": 0
   },
   "Cedric Tillman": {
-    "games": 3,
+    "games": 4,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -5180,10 +5180,10 @@
     "rec_tds_pg": 0
   },
   "J.J. McCarthy": {
-    "games": 8,
-    "pass_ypg": 199.3,
-    "pass_tds_pg": 0.75,
-    "rush_ypg": 15.3,
+    "games": 9,
+    "pass_ypg": 195.6,
+    "pass_tds_pg": 0.78,
+    "rush_ypg": 17.4,
     "rush_tds_pg": 0,
     "rec_pg": 0,
     "rec_ypg": 0,
@@ -5220,7 +5220,7 @@
     "rec_tds_pg": 0
   },
   "Cole Payton": {
-    "games": 1,
+    "games": 2,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -5260,7 +5260,7 @@
     "rec_tds_pg": 0
   },
   "Jack Stoll": {
-    "games": 2,
+    "games": 3,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -5280,14 +5280,14 @@
     "rec_tds_pg": 0
   },
   "Van Jefferson": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.9,
-    "rec_ypg": 12.1,
-    "rec_tds_pg": 0.14
+    "rec_ypg": 11.1,
+    "rec_tds_pg": 0.13
   },
   "Gardner Minshew": {
     "games": 1,
@@ -5320,52 +5320,52 @@
     "rec_tds_pg": 0
   },
   "Trevor Etienne": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 5.3,
+    "rush_ypg": 4.7,
     "rush_tds_pg": 0,
     "rec_pg": 0.6,
-    "rec_ypg": 4.1,
+    "rec_ypg": 3.7,
     "rec_tds_pg": 0
   },
   "Audric Estime": {
-    "games": 5,
+    "games": 6,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 44.8,
-    "rush_tds_pg": 0.4,
-    "rec_pg": 0.4,
-    "rec_ypg": 2,
+    "rush_ypg": 38.7,
+    "rush_tds_pg": 0.33,
+    "rec_pg": 0.3,
+    "rec_ypg": 1.7,
     "rec_tds_pg": 0
   },
   "Savion Williams": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 9.1,
+    "rush_ypg": 11.5,
     "rush_tds_pg": 0,
-    "rec_pg": 2.1,
-    "rec_ypg": 22.6,
-    "rec_tds_pg": 0.14
+    "rec_pg": 2.3,
+    "rec_ypg": 24,
+    "rec_tds_pg": 0.13
   },
   "Coleman Owen": {
-    "games": 4,
+    "games": 5,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0,
-    "rec_ypg": 0,
+    "rec_pg": 0.2,
+    "rec_ypg": 4.6,
     "rec_tds_pg": 0
   },
   "Jawhar Jordan": {
-    "games": 1,
+    "games": 2,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 43,
-    "rush_tds_pg": 1,
-    "rec_pg": 1,
+    "rush_ypg": 36,
+    "rush_tds_pg": 0.5,
+    "rec_pg": 2,
     "rec_ypg": 7,
     "rec_tds_pg": 0
   },
@@ -5380,24 +5380,24 @@
     "rec_tds_pg": 0
   },
   "Pharaoh Brown": {
-    "games": 5,
+    "games": 6,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.2,
-    "rec_ypg": 1.4,
+    "rec_ypg": 1.2,
     "rec_tds_pg": 0
   },
   "Andrew Armstrong": {
-    "games": 8,
+    "games": 9,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 0.4,
-    "rec_ypg": 7.4,
-    "rec_tds_pg": 0.13
+    "rec_ypg": 8,
+    "rec_tds_pg": 0.11
   },
   "Justin Watson": {
     "games": 2,
@@ -5420,10 +5420,10 @@
     "rec_tds_pg": 0
   },
   "Tanner McKee": {
-    "games": 3,
-    "pass_ypg": 212.7,
-    "pass_tds_pg": 0.67,
-    "rush_ypg": 8.7,
+    "games": 4,
+    "pass_ypg": 171.3,
+    "pass_tds_pg": 0.5,
+    "rush_ypg": 6.5,
     "rush_tds_pg": 0,
     "rec_pg": 0,
     "rec_ypg": 0,
@@ -5450,7 +5450,7 @@
     "rec_tds_pg": 0
   },
   "Irvin Charles": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -5480,33 +5480,33 @@
     "rec_tds_pg": 0
   },
   "Khalil Herbert": {
-    "games": 6,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 4.7,
-    "rush_tds_pg": 0,
-    "rec_pg": 1,
-    "rec_ypg": 5.2,
-    "rec_tds_pg": 0
-  },
-  "Anthony Tyus III": {
     "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 3.3,
-    "rush_tds_pg": 0.14,
+    "rush_ypg": 4,
+    "rush_tds_pg": 0,
+    "rec_pg": 1.3,
+    "rec_ypg": 8.6,
+    "rec_tds_pg": 0
+  },
+  "Anthony Tyus III": {
+    "games": 8,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 2.9,
+    "rush_tds_pg": 0.13,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "John Metchie III": {
-    "games": 7,
+    "games": 8,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1.7,
-    "rec_ypg": 15.7,
+    "rec_pg": 1.5,
+    "rec_ypg": 13.8,
     "rec_tds_pg": 0
   },
   "Erick All Jr.": {
@@ -5530,13 +5530,13 @@
     "rec_tds_pg": 0
   },
   "Marvin Mims Jr.": {
-    "games": 6,
+    "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 3.8,
+    "rush_ypg": 3.3,
     "rush_tds_pg": 0,
-    "rec_pg": 1.5,
-    "rec_ypg": 23.3,
+    "rec_pg": 1.3,
+    "rec_ypg": 20,
     "rec_tds_pg": 0
   },
   "DeAndre Carter": {
@@ -5550,14 +5550,14 @@
     "rec_tds_pg": 0
   },
   "Josh Jacobs": {
-    "games": 4,
+    "games": 5,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 37.3,
-    "rush_tds_pg": 0.25,
-    "rec_pg": 3.5,
-    "rec_ypg": 19,
-    "rec_tds_pg": 0.5
+    "rush_ypg": 45,
+    "rush_tds_pg": 0.4,
+    "rec_pg": 3.4,
+    "rec_ypg": 18.2,
+    "rec_tds_pg": 0.4
   },
   "Pierre Strong Jr.": {
     "games": 3,
@@ -5570,20 +5570,20 @@
     "rec_tds_pg": 0
   },
   "Tank Dell": {
-    "games": 6,
+    "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0.3,
     "rush_tds_pg": 0,
-    "rec_pg": 3.2,
-    "rec_ypg": 47.5,
-    "rec_tds_pg": 0.17
+    "rec_pg": 3.1,
+    "rec_ypg": 45,
+    "rec_tds_pg": 0.14
   },
   "Jaydn Ott": {
-    "games": 6,
+    "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 5.2,
+    "rush_ypg": 4.4,
     "rush_tds_pg": 0,
     "rec_pg": 0,
     "rec_ypg": 0,
@@ -5600,43 +5600,43 @@
     "rec_tds_pg": 0
   },
   "CJ Daniels": {
-    "games": 6,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 0,
-    "rush_tds_pg": 0,
-    "rec_pg": 0.2,
-    "rec_ypg": 3.7,
-    "rec_tds_pg": 0
-  },
-  "Kevin Coleman Jr.": {
     "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 2.4,
+    "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1,
-    "rec_ypg": 10.1,
-    "rec_tds_pg": 0.14
+    "rec_pg": 0.3,
+    "rec_ypg": 6,
+    "rec_tds_pg": 0
+  },
+  "Kevin Coleman Jr.": {
+    "games": 8,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 3.5,
+    "rush_tds_pg": 0,
+    "rec_pg": 1.3,
+    "rec_ypg": 17.6,
+    "rec_tds_pg": 0.13
   },
   "Jalin Hyatt": {
-    "games": 6,
+    "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.2,
-    "rec_ypg": 0.7,
+    "rec_pg": 0.1,
+    "rec_ypg": 0.6,
     "rec_tds_pg": 0
   },
   "Thomas Fidone II": {
-    "games": 3,
+    "games": 4,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.7,
-    "rec_ypg": 12.3,
+    "rec_pg": 0.5,
+    "rec_ypg": 9.3,
     "rec_tds_pg": 0
   },
   "Elijah Mitchell": {
@@ -5650,33 +5650,33 @@
     "rec_tds_pg": 0
   },
   "Eli Stowers": {
+    "games": 7,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 0.9,
+    "rec_ypg": 10,
+    "rec_tds_pg": 0
+  },
+  "Grant Calcaterra": {
     "games": 6,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1,
-    "rec_ypg": 11.7,
-    "rec_tds_pg": 0
-  },
-  "Grant Calcaterra": {
-    "games": 5,
-    "pass_ypg": 0,
-    "pass_tds_pg": 0,
-    "rush_ypg": 0,
-    "rush_tds_pg": 0,
-    "rec_pg": 0,
-    "rec_ypg": 0,
+    "rec_pg": 0.2,
+    "rec_ypg": 1,
     "rec_tds_pg": 0
   },
   "Velus Jones Jr.": {
-    "games": 3,
+    "games": 4,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 2.7,
+    "rush_ypg": 1.8,
     "rush_tds_pg": 0,
     "rec_pg": 0.3,
-    "rec_ypg": 2.7,
+    "rec_ypg": 2,
     "rec_tds_pg": 0
   },
   "Christian Kirk": {
@@ -5710,7 +5710,7 @@
     "rec_tds_pg": 0
   },
   "K.J. Osborn": {
-    "games": 2,
+    "games": 3,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -5750,7 +5750,7 @@
     "rec_tds_pg": 0
   },
   "Cam Grandy": {
-    "games": 5,
+    "games": 6,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -5780,33 +5780,33 @@
     "rec_tds_pg": 0
   },
   "Anthony Richardson": {
-    "games": 3,
-    "pass_ypg": 68.7,
-    "pass_tds_pg": 0,
-    "rush_ypg": 19.7,
-    "rush_tds_pg": 0.33,
+    "games": 4,
+    "pass_ypg": 104,
+    "pass_tds_pg": 0.75,
+    "rush_ypg": 30,
+    "rush_tds_pg": 0.25,
     "rec_pg": 0.3,
-    "rec_ypg": -2.7,
+    "rec_ypg": -2,
     "rec_tds_pg": 0
   },
   "DJ Giddens": {
-    "games": 4,
+    "games": 5,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 12.5,
+    "rush_ypg": 10.6,
     "rush_tds_pg": 0,
-    "rec_pg": 0.3,
-    "rec_ypg": 2.8,
+    "rec_pg": 0.4,
+    "rec_ypg": 3.2,
     "rec_tds_pg": 0
   },
   "LeQuint Allen Jr.": {
-    "games": 6,
+    "games": 7,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0.2,
+    "rush_ypg": 0.1,
     "rush_tds_pg": 0,
-    "rec_pg": 0.5,
-    "rec_ypg": 1.5,
+    "rec_pg": 0.6,
+    "rec_ypg": 2.9,
     "rec_tds_pg": 0
   },
   "Jaydon Blue": {
@@ -5820,7 +5820,7 @@
     "rec_tds_pg": 0
   },
   "Jalen Milroe": {
-    "games": 2,
+    "games": 3,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -5830,14 +5830,14 @@
     "rec_tds_pg": 0
   },
   "Zach Charbonnet": {
-    "games": 5,
+    "games": 6,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 72.6,
-    "rush_tds_pg": 0.4,
+    "rush_ypg": 71.3,
+    "rush_tds_pg": 0.33,
     "rec_pg": 1.8,
-    "rec_ypg": 8.2,
-    "rec_tds_pg": 0
+    "rec_ypg": 10.8,
+    "rec_tds_pg": 0.17
   },
   "Robert Henry Jr.": {
     "games": 2,
@@ -5850,13 +5850,13 @@
     "rec_tds_pg": 0
   },
   "Xavier Restrepo": {
-    "games": 5,
+    "games": 6,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.4,
-    "rec_ypg": 18.4,
+    "rec_pg": 2.7,
+    "rec_ypg": 18.5,
     "rec_tds_pg": 0
   },
   "Harrison Wallace III": {
@@ -5880,7 +5880,7 @@
     "rec_tds_pg": 0
   },
   "Ja'Tavion Sanders": {
-    "games": 2,
+    "games": 3,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -5890,23 +5890,23 @@
     "rec_tds_pg": 0
   },
   "Salvon Ahmed": {
-    "games": 4,
+    "games": 5,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 27,
+    "rush_ypg": 24.6,
     "rush_tds_pg": 0,
-    "rec_pg": 0.5,
-    "rec_ypg": 4.3,
+    "rec_pg": 0.6,
+    "rec_ypg": 4.4,
     "rec_tds_pg": 0
   },
   "Stephen Carlson": {
-    "games": 4,
+    "games": 5,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1,
-    "rec_ypg": 10,
+    "rec_pg": 0.8,
+    "rec_ypg": 8,
     "rec_tds_pg": 0
   },
   "Jordan Hudson": {
@@ -5960,13 +5960,13 @@
     "rec_tds_pg": 0
   },
   "Carlos Washington Jr.": {
-    "games": 1,
+    "games": 2,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
     "rec_pg": 1,
-    "rec_ypg": 8,
+    "rec_ypg": 7.5,
     "rec_tds_pg": 0
   },
   "Max Brosmer": {
@@ -6000,14 +6000,14 @@
     "rec_tds_pg": 0
   },
   "Jordyn Tyson": {
-    "games": 5,
+    "games": 6,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 0.8,
+    "rush_ypg": 0.7,
     "rush_tds_pg": 0,
-    "rec_pg": 4.2,
-    "rec_ypg": 38.4,
-    "rec_tds_pg": 0
+    "rec_pg": 4,
+    "rec_ypg": 36.3,
+    "rec_tds_pg": 0.17
   },
   "Gregory Desrosiers": {
     "games": 2,
@@ -6030,11 +6030,11 @@
     "rec_tds_pg": 0
   },
   "Joe Milton": {
-    "games": 4,
-    "pass_ypg": 199,
-    "pass_tds_pg": 1.25,
-    "rush_ypg": 20.5,
-    "rush_tds_pg": 0.25,
+    "games": 5,
+    "pass_ypg": 173,
+    "pass_tds_pg": 1,
+    "rush_ypg": 18.8,
+    "rush_tds_pg": 0.2,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
@@ -6050,13 +6050,13 @@
     "rec_tds_pg": 0
   },
   "Jaden Bradley": {
-    "games": 1,
+    "games": 2,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 1,
-    "rec_ypg": 12,
+    "rec_pg": 0.5,
+    "rec_ypg": 6,
     "rec_tds_pg": 0
   },
   "Carson Beck": {
@@ -6080,7 +6080,7 @@
     "rec_tds_pg": 0
   },
   "Zaire Mitchell-Paden": {
-    "games": 3,
+    "games": 4,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -6150,23 +6150,23 @@
     "rec_tds_pg": 0
   },
   "Kyle McCord": {
-    "games": 4,
-    "pass_ypg": 172.8,
-    "pass_tds_pg": 0.5,
-    "rush_ypg": 6.8,
-    "rush_tds_pg": 0.25,
+    "games": 5,
+    "pass_ypg": 201.2,
+    "pass_tds_pg": 0.6,
+    "rush_ypg": 8.4,
+    "rush_tds_pg": 0.2,
     "rec_pg": 0,
     "rec_ypg": 0,
     "rec_tds_pg": 0
   },
   "Jalen Reagor": {
-    "games": 2,
+    "games": 3,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0,
-    "rec_ypg": 0,
+    "rec_pg": 0.3,
+    "rec_ypg": 2,
     "rec_tds_pg": 0
   },
   "Devin Culp": {
@@ -6210,14 +6210,14 @@
     "rec_tds_pg": 0
   },
   "Tyrell Shavers": {
-    "games": 3,
+    "games": 4,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.3,
-    "rec_ypg": 3.3,
-    "rec_tds_pg": 0
+    "rec_pg": 0.5,
+    "rec_ypg": 5,
+    "rec_tds_pg": 0.25
   },
   "Jashaun Corbin": {
     "games": 2,
@@ -6230,34 +6230,34 @@
     "rec_tds_pg": 0
   },
   "Quez Watkins": {
-    "games": 2,
+    "games": 3,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 0.5,
-    "rec_ypg": 13,
-    "rec_tds_pg": 0
+    "rec_pg": 0.7,
+    "rec_ypg": 22.3,
+    "rec_tds_pg": 0.33
   },
   "Xavier Gipson": {
-    "games": 3,
+    "games": 4,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
-    "rush_ypg": 18.7,
-    "rush_tds_pg": 0.33,
-    "rec_pg": 0.7,
-    "rec_ypg": 3.7,
+    "rush_ypg": 14.3,
+    "rush_tds_pg": 0.25,
+    "rec_pg": 0.8,
+    "rec_ypg": 7.8,
     "rec_tds_pg": 0
   },
   "Max Hurleman": {
-    "games": 3,
+    "games": 4,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
     "rush_tds_pg": 0,
-    "rec_pg": 2.7,
-    "rec_ypg": 39,
-    "rec_tds_pg": 0.33
+    "rec_pg": 2,
+    "rec_ypg": 29.3,
+    "rec_tds_pg": 0.25
   },
   "Kedon Slovis": {
     "games": 2,
@@ -6280,7 +6280,7 @@
     "rec_tds_pg": 0
   },
   "Gage Larvadain": {
-    "games": 1,
+    "games": 2,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -6300,7 +6300,7 @@
     "rec_tds_pg": 0
   },
   "Austin Trammell": {
-    "games": 1,
+    "games": 2,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -6350,7 +6350,7 @@
     "rec_tds_pg": 0
   },
   "Qadir Ismail": {
-    "games": 1,
+    "games": 2,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -6390,7 +6390,7 @@
     "rec_tds_pg": 0
   },
   "John FitzPatrick": {
-    "games": 1,
+    "games": 2,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -6400,7 +6400,7 @@
     "rec_tds_pg": 0
   },
   "Amar Johnson": {
-    "games": 1,
+    "games": 2,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
     "rush_ypg": 0,
@@ -6420,6 +6420,76 @@
     "rec_tds_pg": 0
   },
   "Nick DeGennaro": {
+    "games": 1,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 0,
+    "rec_ypg": 0,
+    "rec_tds_pg": 0
+  },
+  "Hassan Haskins": {
+    "games": 1,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 0,
+    "rec_ypg": 0,
+    "rec_tds_pg": 0
+  },
+  "Isiah Pacheco": {
+    "games": 1,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 57,
+    "rush_tds_pg": 0,
+    "rec_pg": 1,
+    "rec_ypg": 20,
+    "rec_tds_pg": 0
+  },
+  "Dominic Lovett": {
+    "games": 1,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 0,
+    "rec_ypg": 0,
+    "rec_tds_pg": 0
+  },
+  "Harrison Bryant": {
+    "games": 1,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 0,
+    "rec_ypg": 0,
+    "rec_tds_pg": 0
+  },
+  "Luke Grimm": {
+    "games": 1,
+    "pass_ypg": 0,
+    "pass_tds_pg": 0,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 0,
+    "rec_ypg": 0,
+    "rec_tds_pg": 0
+  },
+  "Aidan O'Connell": {
+    "games": 1,
+    "pass_ypg": 92,
+    "pass_tds_pg": 1,
+    "rush_ypg": 0,
+    "rush_tds_pg": 0,
+    "rec_pg": 0,
+    "rec_ypg": 0,
+    "rec_tds_pg": 0
+  },
+  "Will Howard": {
     "games": 1,
     "pass_ypg": 0,
     "pass_tds_pg": 0,
